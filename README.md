@@ -1,6 +1,19 @@
 # Open-source projects
 
-I build open-source tools for connected devices, macOS, and networking. Explore the projects and their latest releases at [idy.dev](https://idy.dev/).
+I build open-source projects for handhelds, connected devices, macOS, and networking. Explore the projects and their latest releases at [idy.dev](https://idy.dev/).
+
+## Gizlet
+
+- **[Gizlet](https://gizlet.io/)** — A platform for publishing and installing native handheld apps and games through GitHub Releases. [Source](https://github.com/gizlet/gizlet)
+- **[Gizlet OS](https://gizlet.io/os)** — Linux, an app launcher, and SD card images for handhelds such as the R36S. [Install](https://gizlet.io/install) · [Source](https://github.com/gizlet/os)
+- **[RayUI](https://rayui.gizlet.io/)** — A declarative, gamepad-friendly UI toolkit for Rust and raylib. [Component gallery](https://gizlet.io/github.com/gizlet/rayui-gallery) · [Source](https://github.com/gizlet/rayui)
+- **[Gizlet Browser](https://gizlet.io/github.com/gizlet/browser)** — A WebKit browser designed for handheld controls. [Source](https://github.com/gizlet/browser)
+- **[Gizlet Skills](https://github.com/gizlet/skill)** — Coding-agent skills for setting up Gizlet and building and publishing apps and games.
+- **[Math Puzzle House](https://gizlet.io/github.com/idy/math-puzzle)** — Playable math puzzles adapted from MathPuzzle.com. [Source](https://github.com/idy/math-puzzle)
+- **[My Pocket Library](https://gizlet.io/github.com/idy/my-pocket-library)** — An offline reader and media player for a child's own files. [Source](https://github.com/idy/my-pocket-library)
+- **[My Pocket Vocabulary](https://gizlet.io/github.com/idy/my-pocket-vocabulary)** — Offline textbook vocabulary practice with flashcards, quizzes, and spaced review. [Source](https://github.com/idy/my-pocket-vocabulary)
+
+## Other projects
 
 - **[GizClaw](https://gizclaw.github.io/gizclaw/)** — An agent runtime and edge-server platform for connected devices, with a server, CLI, WebRTC transport, APIs, and SDKs. [Source](https://github.com/GizClaw/gizclaw)
 - **[GizMoth](https://github.com/GizClaw/gizmoth)** — A desktop app for pairing and managing GizOS devices and building and deploying Lua apps with an embedded coding agent.

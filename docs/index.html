@@ -7,13 +7,13 @@
     <meta name="theme-color" content="#0b5cad" data-idy-theme-color-light="#0b5cad" data-idy-theme-color-dark="#0b3d73" />
     <meta
       name="description"
-      content="Open-source projects by idy: GizClaw, GizMoth, GizOS, yesman, Nootify, CH348 macOS, TailSplit, TailRelay, WGC, sing-box-flutter, Magpie Design System, and the Homebrew tap. Explore the projects and their latest releases."
+      content="Explore idy’s open-source projects, including the Gizlet handheld platform, learning apps, and tools for connected devices, macOS, and networking."
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Open-source projects — idy.dev" />
     <meta
       property="og:description"
-      content="Open-source projects by idy: GizClaw, GizMoth, GizOS, yesman, Nootify, CH348 macOS, TailSplit, TailRelay, WGC, sing-box-flutter, Magpie Design System, and the Homebrew tap. Explore the projects and their latest releases."
+      content="Explore idy’s open-source projects, including the Gizlet handheld platform, learning apps, and tools for connected devices, macOS, and networking."
     />
     <meta property="og:url" content="https://idy.dev/" />
     <title>Open-source projects — idy.dev</title>
@@ -160,6 +160,14 @@
               All</button
             ><button
               type="button"
+              data-category="gizlet"
+              data-i18n="categoryGizlet"
+              aria-pressed="false"
+              aria-controls="project-rows"
+            >
+              Gizlet</button
+            ><button
+              type="button"
               data-category="devices"
               data-i18n="categoryDevices"
               aria-pressed="false"
@@ -237,7 +245,7 @@
           </div>
         </form>
         <div class="directory-meta">
-          <p id="project-count" role="status" aria-live="polite">12 projects</p>
+          <p id="project-count" role="status" aria-live="polite">20 projects</p>
           <div class="status-meta">
             <p id="release-check-time" role="status" aria-live="polite">
               Open GitHub for current release information.
@@ -280,11 +288,315 @@
             </tr>
           </thead>
           <tbody id="project-rows" role="rowgroup">
+            <tr class="project" data-repository="gizlet/gizlet" data-category="gizlet" data-order="0" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://gizlet.io/">Gizlet</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="gizletDescription">
+                  Turn handheld consoles into pocket Linux computers. Browse native apps and games or publish your own through GitHub Releases.
+                </p>
+                <p class="project-links">
+                  <a href="https://gizlet.io/explore" data-i18n="gizletExplore">Explore apps</a>
+                  <a href="https://gizlet.io/github.com/idy" data-i18n="gizletByIdy">Gizlets by idy</a>
+                  <a href="https://github.com/gizlet/gizlet" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/gizlet/gizlet/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
+            <tr class="project" data-repository="gizlet/os" data-category="gizlet" data-order="1" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://gizlet.io/os">Gizlet OS</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="gizletOsDescription">
+                  A Linux system for handhelds such as the R36S, with an app launcher and SD card images.
+                </p>
+                <p class="project-links">
+                  <a href="https://gizlet.io/install" data-i18n="gizletInstall">Install Gizlet OS</a>
+                  <a href="https://github.com/gizlet/os" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/gizlet/os/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
+            <tr class="project" data-repository="gizlet/rayui" data-category="gizlet" data-order="2" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://rayui.gizlet.io/">RayUI</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="rayuiDescription">
+                  A declarative UI toolkit for Rust and raylib, designed for gamepad navigation and pointer input on handhelds and desktops.
+                </p>
+                <p class="project-links">
+                  <a href="https://gizlet.io/github.com/gizlet/rayui-gallery" data-i18n="componentCatalogue">Component catalogue</a>
+                  <a href="https://github.com/gizlet/rayui" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/gizlet/rayui/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
+            <tr class="project" data-repository="gizlet/browser" data-category="gizlet" data-order="3" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://gizlet.io/github.com/gizlet/browser">Gizlet Browser</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="gizletBrowserDescription">
+                  A WebKit browser for Gizlet handhelds, with gamepad navigation and an on-screen keyboard.
+                </p>
+                <p class="project-links">
+                  <a href="https://gizlet.io/github.com/gizlet/browser" data-i18n="gizletStoreLink">View on Gizlet</a>
+                  <a href="https://github.com/gizlet/browser" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/gizlet/browser/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
+            <tr class="project" data-repository="gizlet/skill" data-category="gizlet" data-order="4" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://github.com/gizlet/skill">Gizlet Skills</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="gizletSkillsDescription">
+                  Skills for coding agents to prepare a Gizlet OS card, install the desktop Launcher, and build and publish Gizlet apps and games.
+                </p>
+                <p class="project-links">
+                  <a href="https://github.com/gizlet/skill" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/gizlet/skill/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
+            <tr class="project" data-repository="idy/math-puzzle" data-category="gizlet" data-order="5" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://gizlet.io/github.com/idy/math-puzzle" data-i18n="mathPuzzleTitle">Math Puzzle House</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="mathPuzzleDescription">
+                  Play with sparse rulers, tilings, and magic squares in puzzles adapted from MathPuzzle.com for Gizlet handhelds and desktops.
+                </p>
+                <p class="project-links">
+                  <a href="https://gizlet.io/github.com/idy/math-puzzle" data-i18n="gizletStoreLink">View on Gizlet</a>
+                  <a href="https://github.com/idy/math-puzzle" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/idy/math-puzzle/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
+            <tr class="project" data-repository="idy/my-pocket-library" data-category="gizlet" data-order="6" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://gizlet.io/github.com/idy/my-pocket-library" data-i18n="pocketLibraryTitle">My Pocket Library</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="pocketLibraryDescription">
+                  An offline Gizlet app for children to read along with their own picture books and textbooks, or play songs and videos from the handheld’s card.
+                </p>
+                <p class="project-links">
+                  <a href="https://gizlet.io/github.com/idy/my-pocket-library" data-i18n="gizletStoreLink">View on Gizlet</a>
+                  <a href="https://github.com/idy/my-pocket-library" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/idy/my-pocket-library/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
+            <tr class="project" data-repository="idy/my-pocket-vocabulary" data-category="gizlet" data-order="7" role="row">
+              <th scope="row" class="project-identity" role="rowheader">
+                <div class="project-heading">
+                  <h2><a href="https://gizlet.io/github.com/idy/my-pocket-vocabulary" data-i18n="pocketVocabularyTitle">My Pocket Vocabulary</a></h2>
+                  <span class="project-category" data-i18n="categoryGizlet">Gizlet</span>
+                </div>
+                <p class="project-description" data-i18n="pocketVocabularyDescription">
+                  Learn textbook vocabulary unit by unit on a Gizlet handheld, with flashcards, short quizzes, and spaced review that works offline.
+                </p>
+                <p class="project-links">
+                  <a href="https://gizlet.io/github.com/idy/my-pocket-vocabulary" data-i18n="gizletStoreLink">View on Gizlet</a>
+                  <a href="https://github.com/idy/my-pocket-vocabulary" data-i18n="source">Source</a>
+                </p>
+                <details class="download-details" hidden="">
+                  <summary data-i18n="downloads">Downloads</summary>
+                  <ul class="release-downloads" data-downloads="" aria-label="Downloads" data-i18n-aria-label="downloads"></ul>
+                  <p class="release-note" data-download-note="" hidden=""></p>
+                </details>
+              </th>
+              <td class="version-cell" role="cell">
+                <div class="rev-head" aria-hidden="true">
+                  <span data-i18n="revStatus">Status</span>
+                  <span data-i18n="revVersion">Version</span>
+                  <span data-i18n="revDate">Date</span>
+                </div>
+                <span class="cell-label" data-i18n="publishedLabel">Released</span>
+                <p class="release-summary">
+                  <span data-release-status="">See GitHub</span>
+                  <a data-release-link="" href="https://github.com/idy/my-pocket-vocabulary/releases" data-i18n="releases">Releases</a>
+                </p>
+                <span class="release-date"></span>
+              </td>
+              <td class="releasing-cell" role="cell">
+                <span class="cell-label" data-i18n="releasingLabel">Releasing</span>
+                <ul class="releasing-list" data-releasing-list="" hidden=""></ul>
+                <span class="releasing-empty" data-releasing-empty="">See release information</span>
+              </td>
+            </tr>
             <tr
               class="project"
               data-repository="GizClaw/gizclaw"
               data-category="devices"
-              data-order="0"
+              data-order="8"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -374,7 +686,7 @@
               class="project"
               data-repository="GizClaw/gizmoth"
               data-category="devices"
-              data-order="1"
+              data-order="9"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -467,7 +779,7 @@
               class="project"
               data-repository="GizClaw/gizos"
               data-category="devices"
-              data-order="2"
+              data-order="10"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -551,7 +863,7 @@
               class="project"
               data-repository="idy/yesman"
               data-category="desktop"
-              data-order="3"
+              data-order="11"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -635,7 +947,7 @@
               class="project"
               data-repository="idy/nootify"
               data-category="desktop"
-              data-order="4"
+              data-order="12"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -734,7 +1046,7 @@
               class="project"
               data-repository="idy/ch348-macos"
               data-category="devices"
-              data-order="5"
+              data-order="13"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -828,7 +1140,7 @@
               class="project"
               data-repository="idy/tailsplit"
               data-category="networking"
-              data-order="6"
+              data-order="14"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -921,7 +1233,7 @@
               class="project"
               data-repository="idy/tailrelay"
               data-category="networking"
-              data-order="7"
+              data-order="15"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -1009,7 +1321,7 @@
               class="project"
               data-repository="idy/wgc"
               data-category="libraries"
-              data-order="8"
+              data-order="16"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -1099,7 +1411,7 @@
               class="project"
               data-repository="idy/sing-box-flutter"
               data-category="libraries"
-              data-order="9"
+              data-order="17"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -1201,7 +1513,7 @@
               class="project"
               data-repository="idy/magpie-design-system"
               data-category="libraries"
-              data-order="10"
+              data-order="18"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">
@@ -1298,7 +1610,7 @@
               class="project"
               data-repository="idy/homebrew"
               data-category="desktop"
-              data-order="11"
+              data-order="19"
               role="row"
             >
               <th scope="row" class="project-identity" role="rowheader">

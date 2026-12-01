@@ -4,6 +4,14 @@ export const ACTIVE_RELEASE_STATUSES = Object.freeze(["in_progress", "queued", "
 // Only these primary workflows are configured. tagPushOnly records a known
 // tag-only push trigger; dispatch runs never prove their target version.
 export const PROJECTS = Object.freeze([
+  ["gizlet/gizlet", false],
+  ["gizlet/os", true, true],
+  ["gizlet/rayui", false],
+  ["gizlet/browser", false],
+  ["gizlet/skill", false],
+  ["idy/math-puzzle", false],
+  ["idy/my-pocket-library", false],
+  ["idy/my-pocket-vocabulary", false],
   ["GizClaw/gizclaw", true, true, ["monitor-v"]],
   ["GizClaw/gizmoth", true, true],
   ["GizClaw/gizos", true, false, ["gizloader-"]],
