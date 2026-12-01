@@ -1,15 +1,48 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
-  ACTIVE_RELEASE_STATUSES, PROJECTS, fetchProject, githubRequest,
-  normalizeProject, normalizeRelease, normalizeReleasing, projectEndpoints, safeRepositoryUrl,
-} from "../docs/project-status.js";
-import { api, nootify, now, ok, runs, run, release, responses } from "./helpers/github.mjs";
+  ACTIVE_RELEASE_STATUSES, PROJECTS, normalizeProject, normalizeRelease, normalizeReleasing, projectEndpoints, safeRepositoryUrl,
+} from "../scripts/project-status.mjs";
+import { collectSnapshot } from "../scripts/sync-project-status.mjs";
+import { nootify, now, ok, runs, run, release, responses } from "./helpers/github.mjs";
 
 const gizclaw = PROJECTS.find((project) => project.repository === "GizClaw/gizclaw");
 const gizos = PROJECTS.find((project) => project.repository === "GizClaw/gizos");
 const wgc = PROJECTS.find((project) => project.repository === "idy/wgc");
 const activePages = (...items) => [runs(...items), runs(), runs()];
+
+test("CI collects both release fields for the entire directory, even with every 404 fallback", async () => {
+  const seen = [];
+  const snapshot = await collectSnapshot({ now: () => now, request: async (endpoint) => {
+    seen.push(endpoint);
+    const project = PROJECTS.find(({ repository }) => endpoint.split("/").slice(1, 4).join("/") === `repos/${repository}`);
+    if (endpoint === `/repos/${project.repository}`) return ok({ visibility: "public", full_name: project.repository });
+    const paths = projectEndpoints(project);
+    if (endpoint === paths.release) return { status: 404 };
+    if (endpoint === paths.fallback) return ok([release(project, { prerelease: true })]);
+    if (Object.values(paths.releasing ?? {}).includes(endpoint)) return ok(runs());
+    throw new Error(`Unexpected endpoint ${endpoint}`);
+  } });
+  assert.equal(snapshot.generatedAt, now);
+  assert.deepEqual(Object.keys(snapshot.projects), PROJECTS.map(({ repository }) => repository));
+  assert.equal(seen.length, new Set(seen).size);
+  for (const project of PROJECTS) {
+    const record = snapshot.projects[project.repository];
+    assert.deepEqual(record.errors, []);
+    assert.equal(record.release.prerelease, true);
+    assert.equal(record.releasing.state, project.releaseWorkflow ? "none" : "unconfigured");
+  }
+});
+
+test("a total outage preserves the snapshot and non-public projects are never queried for release data", async () => {
+  const seen = [];
+  await assert.rejects(collectSnapshot({ projects: [nootify], request: async (endpoint) => {
+    seen.push(endpoint);
+    return ok({ visibility: "private", private: true, full_name: nootify.repository });
+  } }), /Previous snapshot preserved/);
+  assert.deepEqual(seen, [`/repos/${nootify.repository}`]);
+  await assert.rejects(collectSnapshot({ request: async () => ({ status: 503 }) }), /Previous snapshot preserved/);
+});
 
 test("directory projects retain primary release workflows and proven tag-push configuration", () => {
   assert.deepEqual(PROJECTS.map(project => project.repository), [
@@ -147,66 +180,4 @@ test("unsafe URLs and mismatched release assets never become downloads", () => {
   assert.equal(result.assets[1].browser_download_url, null);
   assert.equal(result.assets[2].browser_download_url, null);
   assert.equal(result.zipball_url, null);
-});
-
-test("direct requests use public GitHub API without credentials, with cancellation and fresh reads", async () => {
-  const calls = [];
-  const request = githubRequest({ fetcher: api({}, (url, options) => calls.push({ url, options })) });
-  await fetchProject(nootify, { request, now: () => now });
-  await fetchProject(nootify, { request, now: () => now });
-  assert.equal(calls.length, 8, "each read must query GitHub again");
-  for (const { url, options } of calls) {
-    assert.ok(url.startsWith("https://api.github.com/repos/idy/nootify/"));
-    assert.equal(options.credentials, "omit");
-    assert.equal(options.headers.Authorization, undefined);
-    assert.equal(options.cache, "no-cache");
-    assert.equal(options.redirect, "error");
-    assert.ok(options.signal instanceof AbortSignal);
-  }
-});
-
-test("latest-release fallback happens only on 404, never on rate limits or server errors", async () => {
-  for (const status of [200, 404, 403, 429, 500]) {
-    const calls = [];
-    const request = githubRequest({ fetcher: api({ release: status === 200 ? ok(release()) : { status } }, (url) => calls.push(url)) });
-    const result = await fetchProject(nootify, { request, now: () => now });
-    assert.equal(calls.length, status === 404 ? 5 : 4);
-    assert.equal(result.release.state, status === 200 ? "published" : status === 404 ? "none" : "unavailable");
-  }
-});
-
-test("active queries find releases beyond thirty newer completed runs", async () => {
-  const history = [...Array.from({ length: 35 }, (_, id) => run(nootify, { id: 200 + id, status: "completed", conclusion: "success" })), run()];
-  const result = await fetchProject(nootify, { now: () => now, request: async (endpoint) => {
-    if (endpoint.endsWith("/releases/latest")) return ok(release());
-    const status = new URL(endpoint, "https://api.github.com").searchParams.get("status");
-    return ok(runs(...history.filter((entry) => entry.status === status).slice(0, 30)));
-  } });
-  assert.equal(result.releasing.versions[0].version, "v0.2.2");
-});
-
-test("each untracked project queries only its own release endpoint", async () => {
-  for (const project of PROJECTS.filter((entry) => !entry.releaseWorkflow)) {
-    const calls = [];
-    const result = await fetchProject(project, { request: async (endpoint) => { calls.push(endpoint); return ok(release(project)); }, now: () => now });
-    assert.deepEqual(calls, [projectEndpoints(project).release]);
-    assert.equal(result.releasing.state, "unconfigured");
-  }
-});
-
-test("rate limits, malformed JSON, offline failures and aborted requests remain explicit", async () => {
-  for (const [status, headers] of [[403, { "x-ratelimit-remaining": "0" }], [429, {}]]) {
-    const request = githubRequest({ fetcher: async () => new Response("{}", { status, headers }) });
-    const result = await fetchProject(nootify, { request, now: () => now });
-    assert.deepEqual(result.errors, ["releasing: rate-limit", "release: rate-limit"]);
-  }
-  const malformed = githubRequest({ fetcher: async () => new Response("invalid") });
-  assert.equal((await malformed(projectEndpoints(nootify).release)).error, "invalid-json");
-  const offline = await fetchProject(nootify, { request: async () => { throw new Error("private diagnostics"); }, now: () => now });
-  assert.deepEqual(offline.errors, ["releasing: network", "release: network"]);
-  assert.doesNotMatch(JSON.stringify(offline), /private diagnostics/);
-  const controller = new AbortController();
-  controller.abort();
-  const aborted = githubRequest({ signal: controller.signal, fetcher: async (_, options) => { options.signal.throwIfAborted(); } });
-  assert.equal((await aborted(projectEndpoints(nootify).release)).error, "network");
 });

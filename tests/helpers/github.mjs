@@ -1,15 +1,7 @@
-import { PROJECTS, projectEndpoints } from "../../docs/project-status.js";
+import { PROJECTS } from "../../scripts/project-status.mjs";
 
 export const nootify = PROJECTS.find((project) => project.repository === "idy/nootify");
 export const now = "2026-11-12T08:00:00.000Z";
-export function memoryStorage() {
-  const data = new Map();
-  return { data,
-    getItem: (key) => data.get(key) ?? null,
-    setItem: (key, value) => data.set(key, String(value)),
-    removeItem: (key) => data.delete(key),
-  };
-}
 export const ok = (data) => ({ status: 200, data });
 export const runs = (...workflow_runs) => ({ total_count: workflow_runs.length, workflow_runs });
 export const run = (project = nootify, overrides = {}) => ({
@@ -32,22 +24,3 @@ export const responses = (project = nootify, overrides = {}) => ({
   in_progress: ok(runs(run(project))), queued: ok(runs()), waiting: ok(runs()),
   release: ok(release(project)), ...overrides,
 });
-
-// Exercise the same public HTTP interface as the browser, without network access.
-export function api(overrides = {}, observe = () => {}) {
-  return async (url, options) => {
-    observe(url, options);
-    const parsed = new URL(url);
-    if (parsed.origin !== "https://api.github.com") throw new Error(`Unexpected origin: ${url}`);
-    const project = PROJECTS.find((item) => parsed.pathname.startsWith(`/repos/${item.repository}/`));
-    if (!project) throw new Error(`Unexpected project: ${url}`);
-    const endpoint = parsed.pathname + parsed.search;
-    const endpoints = projectEndpoints(project);
-    const kind = Object.keys(endpoints.releasing ?? {}).find((key) => endpoints.releasing[key] === endpoint)
-      ?? (endpoint === endpoints.release ? "release" : endpoint === endpoints.fallback ? "fallback" : null);
-    if (!kind) throw new Error(`Unexpected endpoint: ${url}`);
-    const custom = typeof overrides === "function" ? await overrides(project, kind, url) : project === nootify ? overrides[kind] : undefined;
-    const reply = custom ?? (kind === "release" ? ok(release(project)) : kind === "fallback" ? ok([]) : ok(runs()));
-    return new Response(JSON.stringify(reply.data ?? {}), { status: reply.status, headers: reply.headers });
-  };
-}

@@ -1,0 +1,1106 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T17:48:19.733Z",
+  "projects": {
+    "gizlet/gizlet": {
+      "repository": "gizlet/gizlet",
+      "checkedAt": "2026-12-01T17:47:56.695Z",
+      "release": {
+        "state": "none",
+        "tagName": null,
+        "url": null,
+        "prerelease": null,
+        "publishedAt": null,
+        "assets": [],
+        "zipball_url": null
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "gizlet/os": {
+      "repository": "gizlet/os",
+      "checkedAt": "2026-12-01T17:47:58.232Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.4.41",
+        "url": "https://github.com/gizlet/os/releases/tag/v0.4.41",
+        "prerelease": false,
+        "publishedAt": "2026-12-01T16:47:08.000Z",
+        "assets": [
+          {
+            "name": "manifest.json",
+            "browser_download_url": "https://github.com/gizlet/os/releases/download/v0.4.41/manifest.json",
+            "state": "uploaded",
+            "size": 1188
+          },
+          {
+            "name": "manifest.json.sig",
+            "browser_download_url": "https://github.com/gizlet/os/releases/download/v0.4.41/manifest.json.sig",
+            "state": "uploaded",
+            "size": 310
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/gizlet/os/zipball/v0.4.41"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "gizlet/rayui": {
+      "repository": "gizlet/rayui",
+      "checkedAt": "2026-12-01T17:47:55.772Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.1.0",
+        "url": "https://github.com/gizlet/rayui/releases/tag/v0.1.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-01T15:15:43.000Z",
+        "assets": [],
+        "zipball_url": "https://api.github.com/repos/gizlet/rayui/zipball/v0.1.0"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "gizlet/browser": {
+      "repository": "gizlet/browser",
+      "checkedAt": "2026-12-01T17:48:00.007Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.1.3",
+        "url": "https://github.com/gizlet/browser/releases/tag/v0.1.3",
+        "prerelease": false,
+        "publishedAt": "2026-11-30T17:10:40.000Z",
+        "assets": [
+          {
+            "name": "io.gizlet.browser-0.1.3-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/gizlet/browser/releases/download/v0.1.3/io.gizlet.browser-0.1.3-aarch64-unknown-linux-gnu-lite.gzl",
+            "state": "uploaded",
+            "size": 233453445
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/gizlet/browser/zipball/v0.1.3"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "gizlet/skill": {
+      "repository": "gizlet/skill",
+      "checkedAt": "2026-12-01T17:48:00.782Z",
+      "release": {
+        "state": "none",
+        "tagName": null,
+        "url": null,
+        "prerelease": null,
+        "publishedAt": null,
+        "assets": [],
+        "zipball_url": null
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/math-puzzle": {
+      "repository": "idy/math-puzzle",
+      "checkedAt": "2026-12-01T17:47:59.956Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.3.4",
+        "url": "https://github.com/idy/math-puzzle/releases/tag/v0.3.4",
+        "prerelease": false,
+        "publishedAt": "2026-12-01T15:52:08.000Z",
+        "assets": [
+          {
+            "name": "io.github.idy.math-puzzle-0.3.4-aarch64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.4/io.github.idy.math-puzzle-0.3.4-aarch64-apple-darwin-full.gzl",
+            "state": "uploaded",
+            "size": 3515248
+          },
+          {
+            "name": "io.github.idy.math-puzzle-0.3.4-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.4/io.github.idy.math-puzzle-0.3.4-aarch64-unknown-linux-gnu-lite.gzl",
+            "state": "uploaded",
+            "size": 3213409
+          },
+          {
+            "name": "io.github.idy.math-puzzle-0.3.4-x86_64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.4/io.github.idy.math-puzzle-0.3.4-x86_64-apple-darwin-full.gzl",
+            "state": "uploaded",
+            "size": 3523304
+          },
+          {
+            "name": "io.github.idy.math-puzzle-0.3.4-x86_64-pc-windows-msvc-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.4/io.github.idy.math-puzzle-0.3.4-x86_64-pc-windows-msvc-full.gzl",
+            "state": "uploaded",
+            "size": 3858611
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/math-puzzle/zipball/v0.3.4"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/my-pocket-library": {
+      "repository": "idy/my-pocket-library",
+      "checkedAt": "2026-12-01T17:48:02.419Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.1.3",
+        "url": "https://github.com/idy/my-pocket-library/releases/tag/v0.1.3",
+        "prerelease": false,
+        "publishedAt": "2026-12-01T14:46:13.000Z",
+        "assets": [
+          {
+            "name": "io.gizlet.shelf-0.1.3-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.1.3/io.gizlet.shelf-0.1.3-aarch64-unknown-linux-gnu-lite.gzl",
+            "state": "uploaded",
+            "size": 7247699
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/my-pocket-library/zipball/v0.1.3"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/my-pocket-vocabulary": {
+      "repository": "idy/my-pocket-vocabulary",
+      "checkedAt": "2026-12-01T17:48:02.395Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.1.0",
+        "url": "https://github.com/idy/my-pocket-vocabulary/releases/tag/v0.1.0",
+        "prerelease": false,
+        "publishedAt": "2026-12-01T14:38:23.000Z",
+        "assets": [
+          {
+            "name": "io.gizlet.lingo-0.1.0-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.1.0/io.gizlet.lingo-0.1.0-aarch64-unknown-linux-gnu-lite.gzl",
+            "state": "uploaded",
+            "size": 4004696
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/my-pocket-vocabulary/zipball/v0.1.0"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "GizClaw/gizclaw": {
+      "repository": "GizClaw/gizclaw",
+      "checkedAt": "2026-12-01T17:48:04.901Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.35.31",
+        "url": "https://github.com/GizClaw/gizclaw/releases/tag/v0.35.31",
+        "prerelease": false,
+        "publishedAt": "2026-12-01T06:42:42.000Z",
+        "assets": [
+          {
+            "name": "container-image.json",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/container-image.json",
+            "state": "uploaded",
+            "size": 990
+          },
+          {
+            "name": "flutter-gizclaw-0.35.31.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/flutter-gizclaw-0.35.31.tar.gz",
+            "state": "uploaded",
+            "size": 235233
+          },
+          {
+            "name": "flutter-gizclaw_control-0.35.31.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/flutter-gizclaw_control-0.35.31.tar.gz",
+            "state": "uploaded",
+            "size": 26101
+          },
+          {
+            "name": "gizclaw-c-sdk-0.35.31.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/gizclaw-c-sdk-0.35.31.tar.gz",
+            "state": "uploaded",
+            "size": 249182
+          },
+          {
+            "name": "gizclaw-c-sdk-0.35.31.tar.gz.sha256",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/gizclaw-c-sdk-0.35.31.tar.gz.sha256",
+            "state": "uploaded",
+            "size": 95
+          },
+          {
+            "name": "gizclaw_0.35.31_amd64.deb",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/gizclaw_0.35.31_amd64.deb",
+            "state": "uploaded",
+            "size": 71057020
+          },
+          {
+            "name": "gizclaw_0.35.31_arm64.deb",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/gizclaw_0.35.31_arm64.deb",
+            "state": "uploaded",
+            "size": 62728608
+          },
+          {
+            "name": "npm-gizclaw-0.35.31.tgz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/npm-gizclaw-0.35.31.tgz",
+            "state": "uploaded",
+            "size": 178564
+          },
+          {
+            "name": "npm-gizclaw-control-0.35.31.tgz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/npm-gizclaw-control-0.35.31.tgz",
+            "state": "uploaded",
+            "size": 26814
+          },
+          {
+            "name": "release-manifest.json",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/release-manifest.json",
+            "state": "uploaded",
+            "size": 4906
+          },
+          {
+            "name": "SHA256SUMS",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/SHA256SUMS",
+            "state": "uploaded",
+            "size": 1416
+          },
+          {
+            "name": "terraform-provider-gizclaw_0.35.31_darwin_amd64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/terraform-provider-gizclaw_0.35.31_darwin_amd64.zip",
+            "state": "uploaded",
+            "size": 14302326
+          },
+          {
+            "name": "terraform-provider-gizclaw_0.35.31_darwin_arm64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/terraform-provider-gizclaw_0.35.31_darwin_arm64.zip",
+            "state": "uploaded",
+            "size": 13276307
+          },
+          {
+            "name": "terraform-provider-gizclaw_0.35.31_linux_amd64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/terraform-provider-gizclaw_0.35.31_linux_amd64.zip",
+            "state": "uploaded",
+            "size": 13960604
+          },
+          {
+            "name": "terraform-provider-gizclaw_0.35.31_linux_arm64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.31/terraform-provider-gizclaw_0.35.31_linux_arm64.zip",
+            "state": "uploaded",
+            "size": 12612795
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/GizClaw/gizclaw/zipball/v0.35.31"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "GizClaw/gizmoth": {
+      "repository": "GizClaw/gizmoth",
+      "checkedAt": "2026-12-01T17:48:09.049Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.3.13",
+        "url": "https://github.com/GizClaw/gizmoth/releases/tag/v0.3.13",
+        "prerelease": false,
+        "publishedAt": "2026-11-19T19:44:08.000Z",
+        "assets": [
+          {
+            "name": "GizMoth_0.3.13_aarch64-apple-darwin.app.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_aarch64-apple-darwin.app.tar.gz",
+            "state": "uploaded",
+            "size": 32791446
+          },
+          {
+            "name": "GizMoth_0.3.13_aarch64-apple-darwin.app.tar.gz.sig",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_aarch64-apple-darwin.app.tar.gz.sig",
+            "state": "uploaded",
+            "size": 424
+          },
+          {
+            "name": "GizMoth_0.3.13_aarch64-apple-darwin.dmg",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_aarch64-apple-darwin.dmg",
+            "state": "uploaded",
+            "size": 31892412
+          },
+          {
+            "name": "GizMoth_0.3.13_x86_64-apple-darwin.app.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_x86_64-apple-darwin.app.tar.gz",
+            "state": "uploaded",
+            "size": 14561573
+          },
+          {
+            "name": "GizMoth_0.3.13_x86_64-apple-darwin.app.tar.gz.sig",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_x86_64-apple-darwin.app.tar.gz.sig",
+            "state": "uploaded",
+            "size": 424
+          },
+          {
+            "name": "GizMoth_0.3.13_x86_64-apple-darwin.dmg",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_x86_64-apple-darwin.dmg",
+            "state": "uploaded",
+            "size": 14343208
+          },
+          {
+            "name": "GizMoth_0.3.13_x86_64-pc-windows-msvc-setup.exe",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_x86_64-pc-windows-msvc-setup.exe",
+            "state": "uploaded",
+            "size": 9782675
+          },
+          {
+            "name": "GizMoth_0.3.13_x86_64-pc-windows-msvc-setup.exe.sig",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/GizMoth_0.3.13_x86_64-pc-windows-msvc-setup.exe.sig",
+            "state": "uploaded",
+            "size": 440
+          },
+          {
+            "name": "latest.json",
+            "browser_download_url": "https://github.com/GizClaw/gizmoth/releases/download/v0.3.13/latest.json",
+            "state": "uploaded",
+            "size": 1937
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/GizClaw/gizmoth/zipball/v0.3.13"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "GizClaw/gizos": {
+      "repository": "GizClaw/gizos",
+      "checkedAt": "2026-12-01T17:48:09.067Z",
+      "release": {
+        "state": "published",
+        "tagName": "v20261031-200733",
+        "url": "https://github.com/GizClaw/gizos/releases/tag/v20261031-200733",
+        "prerelease": false,
+        "publishedAt": "2026-10-31T20:15:44.000Z",
+        "assets": [
+          {
+            "name": "firmware-release-v20261031-200733.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/firmware-release-v20261031-200733.zip",
+            "state": "uploaded",
+            "size": 9314342
+          },
+          {
+            "name": "gizclaw-firmware-0.1.0.tgz",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/gizclaw-firmware-0.1.0.tgz",
+            "state": "uploaded",
+            "size": 45082
+          },
+          {
+            "name": "gizclaw-gizos-2026.10.31-r200733.tgz",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/gizclaw-gizos-2026.10.31-r200733.tgz",
+            "state": "uploaded",
+            "size": 41869
+          },
+          {
+            "name": "gizclaw-h2loader-0.4.3.tgz",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/gizclaw-h2loader-0.4.3.tgz",
+            "state": "uploaded",
+            "size": 199146
+          },
+          {
+            "name": "gizos-lua-runtime-src-4c506c6f6f272581aae70fffdb9c6b7c8ffc67460941f935cc5b4031e4169ade.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/gizos-lua-runtime-src-4c506c6f6f272581aae70fffdb9c6b7c8ffc67460941f935cc5b4031e4169ade.tar.gz",
+            "state": "uploaded",
+            "size": 685876
+          },
+          {
+            "name": "gizos-lua-runtime-src-4c506c6f6f272581aae70fffdb9c6b7c8ffc67460941f935cc5b4031e4169ade.tar.gz.sha256",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/gizos-lua-runtime-src-4c506c6f6f272581aae70fffdb9c6b7c8ffc67460941f935cc5b4031e4169ade.tar.gz.sha256",
+            "state": "uploaded",
+            "size": 160
+          },
+          {
+            "name": "gizos-release.json",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/gizos-release.json",
+            "state": "uploaded",
+            "size": 900
+          },
+          {
+            "name": "index.json",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/index.json",
+            "state": "uploaded",
+            "size": 1718
+          },
+          {
+            "name": "npm-index.json",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/npm-index.json",
+            "state": "uploaded",
+            "size": 788
+          },
+          {
+            "name": "SHA256SUMS",
+            "browser_download_url": "https://github.com/GizClaw/gizos/releases/download/v20261031-200733/SHA256SUMS",
+            "state": "uploaded",
+            "size": 886
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/GizClaw/gizos/zipball/v20261031-200733"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/yesman": {
+      "repository": "idy/yesman",
+      "checkedAt": "2026-12-01T17:48:08.995Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.1.65",
+        "url": "https://github.com/idy/yesman/releases/tag/v0.1.65",
+        "prerelease": false,
+        "publishedAt": "2026-11-23T23:54:09.000Z",
+        "assets": [
+          {
+            "name": "install.ps1",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/install.ps1",
+            "state": "uploaded",
+            "size": 6909
+          },
+          {
+            "name": "install.sh",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/install.sh",
+            "state": "uploaded",
+            "size": 21301
+          },
+          {
+            "name": "SHA256SUMS",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/SHA256SUMS",
+            "state": "uploaded",
+            "size": 3456
+          },
+          {
+            "name": "update-darwin-amd64.json",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/update-darwin-amd64.json",
+            "state": "uploaded",
+            "size": 2916
+          },
+          {
+            "name": "update-darwin-arm64.json",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/update-darwin-arm64.json",
+            "state": "uploaded",
+            "size": 2914
+          },
+          {
+            "name": "update-linux-amd64.json",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/update-linux-amd64.json",
+            "state": "uploaded",
+            "size": 2908
+          },
+          {
+            "name": "update-linux-arm64.json",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/update-linux-arm64.json",
+            "state": "uploaded",
+            "size": 2908
+          },
+          {
+            "name": "update-windows-amd64.json",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/update-windows-amd64.json",
+            "state": "uploaded",
+            "size": 2922
+          },
+          {
+            "name": "update-windows-arm64.json",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/update-windows-arm64.json",
+            "state": "uploaded",
+            "size": 2920
+          },
+          {
+            "name": "yesman-0.1.61-to-0.1.65-darwin-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.61-to-0.1.65-darwin-amd64.delta",
+            "state": "uploaded",
+            "size": 1333313
+          },
+          {
+            "name": "yesman-0.1.61-to-0.1.65-darwin-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.61-to-0.1.65-darwin-arm64.delta",
+            "state": "uploaded",
+            "size": 1166050
+          },
+          {
+            "name": "yesman-0.1.61-to-0.1.65-linux-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.61-to-0.1.65-linux-amd64.delta",
+            "state": "uploaded",
+            "size": 1160799
+          },
+          {
+            "name": "yesman-0.1.61-to-0.1.65-linux-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.61-to-0.1.65-linux-arm64.delta",
+            "state": "uploaded",
+            "size": 1094018
+          },
+          {
+            "name": "yesman-0.1.61-to-0.1.65-windows-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.61-to-0.1.65-windows-amd64.delta",
+            "state": "uploaded",
+            "size": 1287449
+          },
+          {
+            "name": "yesman-0.1.61-to-0.1.65-windows-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.61-to-0.1.65-windows-arm64.delta",
+            "state": "uploaded",
+            "size": 1139846
+          },
+          {
+            "name": "yesman-0.1.62-to-0.1.65-darwin-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.62-to-0.1.65-darwin-amd64.delta",
+            "state": "uploaded",
+            "size": 1143220
+          },
+          {
+            "name": "yesman-0.1.62-to-0.1.65-darwin-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.62-to-0.1.65-darwin-arm64.delta",
+            "state": "uploaded",
+            "size": 915294
+          },
+          {
+            "name": "yesman-0.1.62-to-0.1.65-linux-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.62-to-0.1.65-linux-amd64.delta",
+            "state": "uploaded",
+            "size": 966101
+          },
+          {
+            "name": "yesman-0.1.62-to-0.1.65-linux-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.62-to-0.1.65-linux-arm64.delta",
+            "state": "uploaded",
+            "size": 902390
+          },
+          {
+            "name": "yesman-0.1.62-to-0.1.65-windows-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.62-to-0.1.65-windows-amd64.delta",
+            "state": "uploaded",
+            "size": 1103656
+          },
+          {
+            "name": "yesman-0.1.62-to-0.1.65-windows-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.62-to-0.1.65-windows-arm64.delta",
+            "state": "uploaded",
+            "size": 941024
+          },
+          {
+            "name": "yesman-0.1.63-to-0.1.65-darwin-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.63-to-0.1.65-darwin-amd64.delta",
+            "state": "uploaded",
+            "size": 1012679
+          },
+          {
+            "name": "yesman-0.1.63-to-0.1.65-darwin-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.63-to-0.1.65-darwin-arm64.delta",
+            "state": "uploaded",
+            "size": 896519
+          },
+          {
+            "name": "yesman-0.1.63-to-0.1.65-linux-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.63-to-0.1.65-linux-amd64.delta",
+            "state": "uploaded",
+            "size": 840722
+          },
+          {
+            "name": "yesman-0.1.63-to-0.1.65-linux-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.63-to-0.1.65-linux-arm64.delta",
+            "state": "uploaded",
+            "size": 830419
+          },
+          {
+            "name": "yesman-0.1.63-to-0.1.65-windows-amd64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.63-to-0.1.65-windows-amd64.delta",
+            "state": "uploaded",
+            "size": 976953
+          },
+          {
+            "name": "yesman-0.1.63-to-0.1.65-windows-arm64.delta",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.63-to-0.1.65-windows-arm64.delta",
+            "state": "uploaded",
+            "size": 896960
+          },
+          {
+            "name": "yesman-0.1.65-1.aarch64.rpm",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-1.aarch64.rpm",
+            "state": "uploaded",
+            "size": 8842749
+          },
+          {
+            "name": "yesman-0.1.65-1.x86_64.rpm",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-1.x86_64.rpm",
+            "state": "uploaded",
+            "size": 9574481
+          },
+          {
+            "name": "yesman-0.1.65-amd64.dmg",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-amd64.dmg",
+            "state": "uploaded",
+            "size": 7291904
+          },
+          {
+            "name": "yesman-0.1.65-arm64.dmg",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-arm64.dmg",
+            "state": "uploaded",
+            "size": 6296576
+          },
+          {
+            "name": "yesman-0.1.65-darwin-amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-darwin-amd64.tar.gz",
+            "state": "uploaded",
+            "size": 9049481
+          },
+          {
+            "name": "yesman-0.1.65-darwin-arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-darwin-arm64.tar.gz",
+            "state": "uploaded",
+            "size": 8273154
+          },
+          {
+            "name": "yesman-0.1.65-linux-amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-linux-amd64.tar.gz",
+            "state": "uploaded",
+            "size": 9570648
+          },
+          {
+            "name": "yesman-0.1.65-linux-arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-linux-arm64.tar.gz",
+            "state": "uploaded",
+            "size": 8839062
+          },
+          {
+            "name": "yesman-0.1.65-windows-amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-windows-amd64.tar.gz",
+            "state": "uploaded",
+            "size": 10003352
+          },
+          {
+            "name": "yesman-0.1.65-windows-arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-0.1.65-windows-arm64.tar.gz",
+            "state": "uploaded",
+            "size": 9131858
+          },
+          {
+            "name": "yesman-setup-0.1.65-amd64.exe",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-setup-0.1.65-amd64.exe",
+            "state": "uploaded",
+            "size": 7723229
+          },
+          {
+            "name": "yesman-setup-0.1.65-arm64.exe",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman-setup-0.1.65-arm64.exe",
+            "state": "uploaded",
+            "size": 6709984
+          },
+          {
+            "name": "yesman_0.1.65_amd64.deb",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman_0.1.65_amd64.deb",
+            "state": "uploaded",
+            "size": 9572434
+          },
+          {
+            "name": "yesman_0.1.65_arm64.deb",
+            "browser_download_url": "https://github.com/idy/yesman/releases/download/v0.1.65/yesman_0.1.65_arm64.deb",
+            "state": "uploaded",
+            "size": 8841050
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/yesman/zipball/v0.1.65"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/nootify": {
+      "repository": "idy/nootify",
+      "checkedAt": "2026-12-01T17:48:13.097Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.3.6",
+        "url": "https://github.com/idy/nootify/releases/tag/v0.3.6",
+        "prerelease": false,
+        "publishedAt": "2026-11-13T14:16:20.000Z",
+        "assets": [
+          {
+            "name": "latest.json",
+            "browser_download_url": "https://github.com/idy/nootify/releases/download/v0.3.6/latest.json",
+            "state": "uploaded",
+            "size": 3051
+          },
+          {
+            "name": "Nootify.app.tar.gz",
+            "browser_download_url": "https://github.com/idy/nootify/releases/download/v0.3.6/Nootify.app.tar.gz",
+            "state": "uploaded",
+            "size": 13908734
+          },
+          {
+            "name": "Nootify.app.tar.gz.sig",
+            "browser_download_url": "https://github.com/idy/nootify/releases/download/v0.3.6/Nootify.app.tar.gz.sig",
+            "state": "uploaded",
+            "size": 433
+          },
+          {
+            "name": "Nootify_0.3.6_aarch64.dmg",
+            "browser_download_url": "https://github.com/idy/nootify/releases/download/v0.3.6/Nootify_0.3.6_aarch64.dmg",
+            "state": "uploaded",
+            "size": 15361502
+          },
+          {
+            "name": "Nootify_0.3.6_x64-setup.exe",
+            "browser_download_url": "https://github.com/idy/nootify/releases/download/v0.3.6/Nootify_0.3.6_x64-setup.exe",
+            "state": "uploaded",
+            "size": 17426940
+          },
+          {
+            "name": "Nootify_0.3.6_x64-setup.exe.sig",
+            "browser_download_url": "https://github.com/idy/nootify/releases/download/v0.3.6/Nootify_0.3.6_x64-setup.exe.sig",
+            "state": "uploaded",
+            "size": 445
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/nootify/zipball/v0.3.6"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/ch348-macos": {
+      "repository": "idy/ch348-macos",
+      "checkedAt": "2026-12-01T17:48:11.714Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.1.1-dev.13-pkg.1",
+        "url": "https://github.com/idy/ch348-macos/releases/tag/v0.1.1-dev.13-pkg.1",
+        "prerelease": true,
+        "publishedAt": "2026-11-04T06:53:51.000Z",
+        "assets": [
+          {
+            "name": "CH348-0.1.1-build13-macos-universal-unsigned.pkg",
+            "browser_download_url": "https://github.com/idy/ch348-macos/releases/download/v0.1.1-dev.13-pkg.1/CH348-0.1.1-build13-macos-universal-unsigned.pkg",
+            "state": "uploaded",
+            "size": 1431257
+          },
+          {
+            "name": "SHA256SUMS",
+            "browser_download_url": "https://github.com/idy/ch348-macos/releases/download/v0.1.1-dev.13-pkg.1/SHA256SUMS",
+            "state": "uploaded",
+            "size": 115
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/ch348-macos/zipball/v0.1.1-dev.13-pkg.1"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/tailsplit": {
+      "repository": "idy/tailsplit",
+      "checkedAt": "2026-12-01T17:48:13.073Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.9.10",
+        "url": "https://github.com/idy/tailsplit/releases/tag/v0.9.10",
+        "prerelease": false,
+        "publishedAt": "2026-11-26T15:42:43.000Z",
+        "assets": [
+          {
+            "name": "release-manifest.json",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/release-manifest.json",
+            "state": "uploaded",
+            "size": 2766
+          },
+          {
+            "name": "SHA256SUMS",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/SHA256SUMS",
+            "state": "uploaded",
+            "size": 1730
+          },
+          {
+            "name": "TailSplit_0.9.10_darwin_amd64.dmg",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_darwin_amd64.dmg",
+            "state": "uploaded",
+            "size": 88755480
+          },
+          {
+            "name": "TailSplit_0.9.10_darwin_amd64.receipt.json",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_darwin_amd64.receipt.json",
+            "state": "uploaded",
+            "size": 1065
+          },
+          {
+            "name": "tailsplit_0.9.10_darwin_amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_darwin_amd64.tar.gz",
+            "state": "uploaded",
+            "size": 12072849
+          },
+          {
+            "name": "TailSplit_0.9.10_darwin_amd64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_darwin_amd64.zip",
+            "state": "uploaded",
+            "size": 83578414
+          },
+          {
+            "name": "TailSplit_0.9.10_darwin_arm64.dmg",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_darwin_arm64.dmg",
+            "state": "uploaded",
+            "size": 81465221
+          },
+          {
+            "name": "TailSplit_0.9.10_darwin_arm64.receipt.json",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_darwin_arm64.receipt.json",
+            "state": "uploaded",
+            "size": 1065
+          },
+          {
+            "name": "tailsplit_0.9.10_darwin_arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_darwin_arm64.tar.gz",
+            "state": "uploaded",
+            "size": 11199623
+          },
+          {
+            "name": "TailSplit_0.9.10_darwin_arm64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_darwin_arm64.zip",
+            "state": "uploaded",
+            "size": 76448800
+          },
+          {
+            "name": "tailsplit_0.9.10_linux_amd64.deb",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_linux_amd64.deb",
+            "state": "uploaded",
+            "size": 9575640
+          },
+          {
+            "name": "tailsplit_0.9.10_linux_amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_linux_amd64.tar.gz",
+            "state": "uploaded",
+            "size": 12866034
+          },
+          {
+            "name": "tailsplit_0.9.10_linux_arm64.deb",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_linux_arm64.deb",
+            "state": "uploaded",
+            "size": 8190748
+          },
+          {
+            "name": "tailsplit_0.9.10_linux_arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_linux_arm64.tar.gz",
+            "state": "uploaded",
+            "size": 11654795
+          },
+          {
+            "name": "tailsplit_0.9.10_windows_amd64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_windows_amd64.zip",
+            "state": "uploaded",
+            "size": 12729694
+          },
+          {
+            "name": "TailSplit_0.9.10_windows_amd64_setup.exe",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_windows_amd64_setup.exe",
+            "state": "uploaded",
+            "size": 317490837
+          },
+          {
+            "name": "tailsplit_0.9.10_windows_arm64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/tailsplit_0.9.10_windows_arm64.zip",
+            "state": "uploaded",
+            "size": 11269693
+          },
+          {
+            "name": "TailSplit_0.9.10_windows_arm64_setup.exe",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.10/TailSplit_0.9.10_windows_arm64_setup.exe",
+            "state": "uploaded",
+            "size": 303664776
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/tailsplit/zipball/v0.9.10"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/tailrelay": {
+      "repository": "idy/tailrelay",
+      "checkedAt": "2026-12-01T17:48:17.250Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.1.2",
+        "url": "https://github.com/idy/tailrelay/releases/tag/v0.1.2",
+        "prerelease": false,
+        "publishedAt": "2026-11-02T04:45:01.000Z",
+        "assets": [
+          {
+            "name": "release-manifest.json",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/release-manifest.json",
+            "state": "uploaded",
+            "size": 1160
+          },
+          {
+            "name": "SHA256SUMS",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/SHA256SUMS",
+            "state": "uploaded",
+            "size": 690
+          },
+          {
+            "name": "tailrelay_0.1.2_darwin_amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/tailrelay_0.1.2_darwin_amd64.tar.gz",
+            "state": "uploaded",
+            "size": 11871464
+          },
+          {
+            "name": "tailrelay_0.1.2_darwin_arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/tailrelay_0.1.2_darwin_arm64.tar.gz",
+            "state": "uploaded",
+            "size": 11035401
+          },
+          {
+            "name": "tailrelay_0.1.2_linux_amd64.deb",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/tailrelay_0.1.2_linux_amd64.deb",
+            "state": "uploaded",
+            "size": 9411552
+          },
+          {
+            "name": "tailrelay_0.1.2_linux_amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/tailrelay_0.1.2_linux_amd64.tar.gz",
+            "state": "uploaded",
+            "size": 12719247
+          },
+          {
+            "name": "tailrelay_0.1.2_linux_arm64.deb",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/tailrelay_0.1.2_linux_arm64.deb",
+            "state": "uploaded",
+            "size": 8020248
+          },
+          {
+            "name": "tailrelay_0.1.2_linux_arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailrelay/releases/download/v0.1.2/tailrelay_0.1.2_linux_arm64.tar.gz",
+            "state": "uploaded",
+            "size": 11560867
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/tailrelay/zipball/v0.1.2"
+      },
+      "releasing": {
+        "state": "none",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/wgc": {
+      "repository": "idy/wgc",
+      "checkedAt": "2026-12-01T17:48:14.732Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.2.0",
+        "url": "https://github.com/idy/wgc/releases/tag/v0.2.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-03T13:36:52.000Z",
+        "assets": [],
+        "zipball_url": "https://api.github.com/repos/idy/wgc/zipball/v0.2.0"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/sing-box-flutter": {
+      "repository": "idy/sing-box-flutter",
+      "checkedAt": "2026-12-01T17:48:14.711Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.2.0",
+        "url": "https://github.com/idy/sing-box-flutter/releases/tag/v0.2.0",
+        "prerelease": false,
+        "publishedAt": "2026-11-09T09:45:48.000Z",
+        "assets": [
+          {
+            "name": "libbox-1.14.4-android.tar.gz",
+            "browser_download_url": "https://github.com/idy/sing-box-flutter/releases/download/v0.2.0/libbox-1.14.4-android.tar.gz",
+            "state": "uploaded",
+            "size": 87103608
+          },
+          {
+            "name": "libbox-1.14.4-apple.tar.gz",
+            "browser_download_url": "https://github.com/idy/sing-box-flutter/releases/download/v0.2.0/libbox-1.14.4-apple.tar.gz",
+            "state": "uploaded",
+            "size": 66405439
+          },
+          {
+            "name": "SHA256SUMS",
+            "browser_download_url": "https://github.com/idy/sing-box-flutter/releases/download/v0.2.0/SHA256SUMS",
+            "state": "uploaded",
+            "size": 188
+          }
+        ],
+        "zipball_url": "https://api.github.com/repos/idy/sing-box-flutter/zipball/v0.2.0"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/magpie-design-system": {
+      "repository": "idy/magpie-design-system",
+      "checkedAt": "2026-12-01T17:48:18.904Z",
+      "release": {
+        "state": "published",
+        "tagName": "v0.4.3",
+        "url": "https://github.com/idy/magpie-design-system/releases/tag/v0.4.3",
+        "prerelease": false,
+        "publishedAt": "2026-11-10T22:48:55.000Z",
+        "assets": [],
+        "zipball_url": "https://api.github.com/repos/idy/magpie-design-system/zipball/v0.4.3"
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    },
+    "idy/homebrew": {
+      "repository": "idy/homebrew",
+      "checkedAt": "2026-12-01T17:48:19.733Z",
+      "release": {
+        "state": "none",
+        "tagName": null,
+        "url": null,
+        "prerelease": null,
+        "publishedAt": null,
+        "assets": [],
+        "zipball_url": null
+      },
+      "releasing": {
+        "state": "unconfigured",
+        "versions": []
+      },
+      "errors": []
+    }
+  }
+}

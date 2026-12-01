@@ -255,9 +255,9 @@
               class="text-button"
               id="refresh-status"
               hidden=""
-              data-i18n="refreshStatus"
+              data-i18n="refreshSnapshot"
             >
-              Refresh releases
+              Reload snapshot
             </button>
           </div>
         </div>
@@ -1725,9 +1725,8 @@
             versions with an active release, including queued or waiting
             releases. A version is shown only when its target tag is confirmed;
             otherwise it is marked “Version not confirmed”. Completed and failed
-            builds are not shown. The browser caches Released data for one hour and
-            Releasing data for five minutes. Refresh requests current data unless
-            GitHub has imposed a retry delay.
+            builds are not shown. Snapshots update on a 15-minute schedule and
+            may be delayed.
           </p>
         </details>
       </section>

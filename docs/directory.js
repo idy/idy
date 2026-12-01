@@ -1,5 +1,4 @@
 import { downloads } from "./downloads.js";
-import { PROJECTS, createGithubCache, fetchProject, githubRequest } from "./project-status.js";
 
 const text = {
   en: {
@@ -28,27 +27,21 @@ const text = {
     tableView: "Table",
     projectColumn: "Project",
     publishedLabel: "Released",
-    refreshStatus: "Refresh releases",
-    refreshing: "Refreshing…",
-    releasesLoading: "Reading GitHub releases · {loaded}/{total}",
-    releasesUnavailable: "GitHub unavailable. Open each repository to check its releases.",
-    releasesTime: "Checked GitHub · {time}",
-    releasesCached: "Local cache · checked {time}",
-    releasesCachedFailure: "Refresh failed · cached data from {time}",
-    releasesLimitedCached: "GitHub request limit reached · cached data from {time} · retry after {retry}",
-    releasesRetry: "GitHub request limit reached · retry after {retry}",
-    cachedStatus: "Last observed: {status}",
-    cachedNoReleasing: "No release was in progress when last checked",
-    releasesPartial: "Some GitHub requests failed · {time}",
-    releasesLimited: "GitHub request limit reached. Try again later or open the repository.",
-    statusLimited: "GitHub request limit reached",
+    refreshSnapshot: "Reload snapshot",
+    refreshing: "Reloading…",
+    snapshotLoading: "Loading GitHub snapshot…",
+    snapshotUnavailable:
+      "GitHub snapshot unavailable. Open each repository to check its status.",
+    snapshotTime: "GitHub snapshot · {time}",
+    snapshotStale: "Older snapshot · {time}",
+    snapshotFailed: "Reload failed · showing {time}",
     projectsCount: "{shown} of {total} projects",
     emptyHeading: "No matching projects",
     emptyText: "Try another name or category.",
     clearFilters: "Clear filters",
     statusExplanation: "About release versions",
     statusExplanationText:
-      "Released is the latest published version. Releasing lists only versions with an active release, including queued or waiting releases. A version is shown only when its target tag is confirmed; otherwise it is marked “Version not confirmed”. Completed and failed builds are not shown. The browser caches Released data for one hour and Releasing data for five minutes. Refresh requests current data unless GitHub has imposed a retry delay.",
+      "Released is the latest published version. Releasing lists only versions with an active release, including queued or waiting releases. A version is shown only when its target tag is confirmed; otherwise it is marked “Version not confirmed”. Completed and failed builds are not shown. Snapshots update on a 15-minute schedule and may be delayed.",
     statusLoading: "Loading…",
     statusUnavailable: "Unavailable",
     previewPublished: "Prerelease",
@@ -75,6 +68,8 @@ const text = {
     releaseInProgress: "Releasing",
     releaseQueued: "Queued",
     releaseWaiting: "Waiting",
+    historicalRelease: "Last observed",
+    staleReleasing: "Awaiting fresh data",
   },
   zh: {
     directoryLabel: "项目目录",
@@ -102,27 +97,20 @@ const text = {
     tableView: "表格",
     projectColumn: "项目",
     publishedLabel: "Released",
-    refreshStatus: "刷新发布信息",
-    refreshing: "刷新中…",
-    releasesLoading: "正在读取 GitHub 发布信息 · {loaded}/{total}",
-    releasesUnavailable: "GitHub 暂不可用，请前往对应仓库查看发布信息。",
-    releasesTime: "已查询 GitHub · {time}",
-    releasesCached: "本地缓存 · 上次查询 {time}",
-    releasesCachedFailure: "刷新失败 · 显示 {time} 的缓存",
-    releasesLimitedCached: "已达到 GitHub 请求上限 · 显示 {time} 的缓存 · {retry} 后可重试",
-    releasesRetry: "已达到 GitHub 请求上限 · {retry} 后可重试",
-    cachedStatus: "上次查询：{status}",
-    cachedNoReleasing: "上次查询时暂无发布中版本",
-    releasesPartial: "部分 GitHub 请求失败 · {time}",
-    releasesLimited: "已达到 GitHub 请求上限，请稍后重试或前往仓库查看。",
-    statusLimited: "已达到 GitHub 请求上限",
+    refreshSnapshot: "重新载入快照",
+    refreshing: "载入中…",
+    snapshotLoading: "正在载入 GitHub 状态快照…",
+    snapshotUnavailable: "GitHub 状态快照暂不可用，请前往对应仓库查看。",
+    snapshotTime: "GitHub 快照 · {time}",
+    snapshotStale: "较早的快照 · {time}",
+    snapshotFailed: "刷新失败 · 显示 {time} 的快照",
     projectsCount: "显示 {shown} / {total} 个项目",
     emptyHeading: "没有匹配的项目",
     emptyText: "试试其他关键词或分类。",
     clearFilters: "清除筛选",
     statusExplanation: "关于版本信息",
     statusExplanationText:
-      "Released 显示最新已发布版本，Releasing 仅列出正在发布、排队或等待中的版本。只有能确认目标标签时才显示版本号，否则标注“版本待确认”。已完成和失败的构建不会展示。已发布版本缓存 1 小时，发布中状态缓存 5 分钟，页面刷新优先复用缓存。点击“刷新发布信息”可主动更新；GitHub 限流期间暂停请求。",
+      "Released 显示最新已发布版本，Releasing 仅列出正在发布、排队或等待中的版本。只有能确认目标标签时才显示版本号，否则标注“版本待确认”。已完成和失败的构建不会展示。快照计划每 15 分钟更新，可能有延迟。",
     statusLoading: "载入中…",
     statusUnavailable: "暂不可用",
     previewPublished: "预发布",
@@ -149,10 +137,21 @@ const text = {
     releaseInProgress: "发布中",
     releaseQueued: "排队中",
     releaseWaiting: "等待中",
+    historicalRelease: "上次观测",
+    staleReleasing: "状态待更新",
   },
 };
 
 const ACTIVE = new Set(["running", "queued", "waiting"]);
+export const STALE_AFTER = 30 * 60 * 1000;
+
+export function isStale(checkedAt, now = Date.now()) {
+  const time = Date.parse(checkedAt);
+  return (
+    !Number.isFinite(time) || time > now + 60000 || now - time > STALE_AFTER
+  );
+}
+
 export function githubLink(value, repository, kind = "any") {
   if (typeof value !== "string") return null;
   try {
@@ -217,17 +216,9 @@ export function startDirectory(
   };
   const refresh = directory.querySelector("#refresh-status");
   const metadata = directory.querySelector("#release-check-time");
-  const projects = rows.map((row) => PROJECTS.find((project) => project.repository === row.dataset.repository));
-  const records = new Map();
-  let storage;
-  try { storage = document.defaultView?.localStorage; } catch { /* Cache in memory when storage is blocked. */ }
-  const responseCache = createGithubCache({ storage, now });
+  let snapshot = null;
   let loading = false;
-  let loaded = 0;
-  let controller;
-  let disposed = false;
-  const limited = (record, kind) => record?.errors.some((error) => error === `${kind}: rate-limit`);
-  const unavailable = (record, kind) => t(limited(record, kind) ? "statusLimited" : "statusUnavailable");
+  let failed = false;
   const t = (key, replacements = {}) =>
     Object.entries(replacements).reduce(
       (value, [name, replacement]) =>
@@ -262,6 +253,7 @@ export function startDirectory(
     const list = cell.querySelector("[data-releasing-list]");
     const empty = cell.querySelector("[data-releasing-empty]");
     const data = record?.releasing;
+    const stale = record && (failed || isStale(record.checkedAt, now()));
     list.replaceChildren();
     const versions =
       data?.state === "active" && Array.isArray(data.versions)
@@ -281,16 +273,15 @@ export function startDirectory(
           : t("unknownVersion");
       const state = document.createElement("span");
       state.className = "releasing-note";
-      state.textContent = t(
-        entry.state === "queued"
-          ? "releaseQueued"
-          : entry.state === "waiting"
-            ? "releaseWaiting"
-            : "releaseInProgress",
-      );
-      if (record?.staleFields?.includes("releasing")) {
-        state.textContent = t("cachedStatus", { status: state.textContent });
-      }
+      state.textContent = stale
+        ? t("historicalRelease")
+        : t(
+            entry.state === "queued"
+              ? "releaseQueued"
+              : entry.state === "waiting"
+                ? "releaseWaiting"
+                : "releaseInProgress",
+          );
       item.append(link, state);
       list.append(item);
     }
@@ -299,11 +290,16 @@ export function startDirectory(
     if (data?.state === "unconfigured") {
       empty.textContent = "—";
       empty.title = t("untrackedReleasing");
+    } else if (stale) {
+      empty.textContent = t("staleReleasing");
+      empty.title = "";
     } else if (data?.state === "none") {
       empty.textContent = "—";
-      empty.title = t(record?.staleFields?.includes("releasing") ? "cachedNoReleasing" : "noReleasing");
+      empty.title = t("noReleasing");
     } else {
-      empty.textContent = record ? unavailable(record, "releasing") : t("statusLoading");
+      empty.textContent = t(
+        snapshot || failed ? "statusUnavailable" : "statusLoading",
+      );
       empty.title = "";
     }
     empty.setAttribute("aria-label", empty.title || empty.textContent);
@@ -337,8 +333,8 @@ export function startDirectory(
         : ""
       : data?.state === "none"
         ? t("noRelease")
-        : record
-          ? t(limited(record, "release") ? "statusLimited" : "unavailableRelease")
+        : snapshot || failed
+          ? t("unavailableRelease")
           : t("statusLoading");
     // Cards name a prerelease in the Status column; the table keeps the inline label.
     const statusCell = row.querySelector(".version-cell > .cell-label");
@@ -419,61 +415,61 @@ export function startDirectory(
   function render() {
     search.placeholder = t("searchPlaceholder");
     for (const row of rows) {
-      const record = records.get(row.dataset.repository);
+      const record = snapshot?.projects[row.dataset.repository];
       releasing(row, record);
       release(row, record);
     }
-    const results = [...records.values()];
-    const errors = results.some((record) => [record.release, record.releasing]
-      .some(({ state }) => state === "unavailable"));
-    const retryAt = Math.max(0, ...results.map((record) => record.retryAt || 0));
-    const rateLimited = retryAt > now() || results.some((record) => limited(record, "release") || limited(record, "releasing"));
-    const usable = results.some((record) => [record.release, record.releasing]
-      .some(({ state }) => state !== "unavailable" && state !== "unconfigured"));
-    const cached = results.some((record) => record.cached);
-    const stale = results.some((record) => record.staleFields?.length);
-    const checkedAt = results.length ? new Date(Math.min(...results.map((record) => Date.parse(record.checkedAt)))).toISOString() : null;
-    let message = cached ? "releasesCached" : "releasesTime";
-    if (errors) message = "releasesPartial";
-    if (stale) message = "releasesCachedFailure";
-    if (!usable) message = "releasesUnavailable";
-    if (rateLimited) message = usable && cached ? "releasesLimitedCached" : "releasesRetry";
-    if (loading) message = "releasesLoading";
-    metadata.textContent = t(message, {
-      loaded, total: projects.length, time: date(checkedAt), retry: date(new Date(retryAt).toISOString()),
-    });
-    metadata.classList.toggle("has-status-error", errors || stale || rateLimited);
+    const timestamp = snapshot ? date(snapshot.generatedAt) : "";
+    metadata.textContent = snapshot
+      ? t(
+          failed
+            ? "snapshotFailed"
+            : isStale(snapshot.generatedAt, now())
+              ? "snapshotStale"
+              : "snapshotTime",
+          { time: timestamp },
+        )
+      : t(failed ? "snapshotUnavailable" : "snapshotLoading");
+    metadata.classList.toggle(
+      "has-status-error",
+      Boolean(failed || (snapshot && isStale(snapshot.generatedAt, now()))),
+    );
     refresh.disabled = loading;
-    refresh.textContent = t(loading ? "refreshing" : "refreshStatus");
+    refresh.textContent = t(loading ? "refreshing" : "refreshSnapshot");
     refresh.setAttribute("aria-busy", String(loading));
     filters();
   }
 
-  async function load(force = false) {
-    if (loading || disposed) return;
+  async function load() {
+    if (loading) return;
     loading = true;
-    loaded = 0;
-    controller = new AbortController();
-    const request = responseCache.wrap(githubRequest({ fetcher, signal: controller.signal, now }), { force });
     render();
-    let cursor = 0;
-    async function worker() {
-      while (cursor < projects.length && !disposed) {
-        const project = projects[cursor++];
-        const record = await fetchProject(project, {
-          request, now: () => new Date(now()).toISOString(),
-        });
-        if (disposed) return;
-        records.set(project.repository, record);
-        loaded++;
-        render();
-      }
-    }
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 10000);
     try {
-      await Promise.all(Array.from({ length: Math.min(3, projects.length) }, worker));
+      const response = await fetcher("project-status.json", {
+        cache: "no-cache",
+        credentials: "omit",
+        signal: controller.signal,
+      });
+      if (!response.ok) throw new Error(`Snapshot: ${response.status}`);
+      const value = await response.json();
+      if (
+        value?.schemaVersion !== 2 ||
+        !Number.isFinite(Date.parse(value.generatedAt)) ||
+        !value.projects ||
+        typeof value.projects !== "object" ||
+        Array.isArray(value.projects)
+      )
+        throw new Error("Invalid status snapshot");
+      snapshot = value;
+      failed = false;
+    } catch {
+      failed = true;
     } finally {
+      clearTimeout(timeout);
       loading = false;
-      if (!disposed) render();
+      render();
     }
   }
 
@@ -504,16 +500,18 @@ export function startDirectory(
     selectCategory("all");
     search.focus();
   });
-  refresh.addEventListener("click", () => load(true));
+  refresh.addEventListener("click", load);
   document.addEventListener("idy:languagechange", onLanguage);
   render();
   const ready = load();
+  const freshnessTimer = setInterval(() => {
+    if (!document.hidden) render();
+  }, 60000);
   return {
     ready,
-    reload: () => load(true),
+    reload: load,
     dispose() {
-      disposed = true;
-      controller?.abort();
+      clearInterval(freshnessTimer);
       document.removeEventListener("idy:languagechange", onLanguage);
     },
   };
