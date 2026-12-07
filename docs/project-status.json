@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T13:04:49.012Z",
+  "generatedAt": "2026-12-07T13:20:23.012Z",
   "projects": {
     "gizlet/gizlet": {
       "repository": "gizlet/gizlet",
-      "checkedAt": "2026-12-07T13:04:34.929Z",
+      "checkedAt": "2026-12-07T13:20:14.722Z",
       "release": {
         "state": "none",
         "tagName": null,
@@ -22,7 +22,7 @@
     },
     "gizlet/os": {
       "repository": "gizlet/os",
-      "checkedAt": "2026-12-07T13:04:35.682Z",
+      "checkedAt": "2026-12-07T13:20:15.299Z",
       "release": {
         "state": "published",
         "tagName": "v0.5.1",
@@ -53,7 +53,7 @@
     },
     "gizlet/rayui": {
       "repository": "gizlet/rayui",
-      "checkedAt": "2026-12-07T13:04:34.596Z",
+      "checkedAt": "2026-12-07T13:20:14.325Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.1",
@@ -71,7 +71,7 @@
     },
     "gizlet/browser": {
       "repository": "gizlet/browser",
-      "checkedAt": "2026-12-07T13:04:36.615Z",
+      "checkedAt": "2026-12-07T13:20:15.967Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.4",
@@ -96,7 +96,7 @@
     },
     "gizlet/skill": {
       "repository": "gizlet/skill",
-      "checkedAt": "2026-12-07T13:04:37.084Z",
+      "checkedAt": "2026-12-07T13:20:16.341Z",
       "release": {
         "state": "published",
         "tagName": "hosted-input-v0.2.0",
@@ -127,7 +127,7 @@
     },
     "idy/math-puzzle": {
       "repository": "idy/math-puzzle",
-      "checkedAt": "2026-12-07T13:04:36.613Z",
+      "checkedAt": "2026-12-07T13:20:15.988Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.7",
@@ -170,7 +170,7 @@
     },
     "idy/my-pocket-library": {
       "repository": "idy/my-pocket-library",
-      "checkedAt": "2026-12-07T13:04:38.073Z",
+      "checkedAt": "2026-12-07T13:20:17.130Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.3",
@@ -195,7 +195,7 @@
     },
     "idy/my-pocket-vocabulary": {
       "repository": "idy/my-pocket-vocabulary",
-      "checkedAt": "2026-12-07T13:04:38.737Z",
+      "checkedAt": "2026-12-07T13:20:16.980Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.0",
@@ -220,106 +220,106 @@
     },
     "GizClaw/gizclaw": {
       "repository": "GizClaw/gizclaw",
-      "checkedAt": "2026-12-07T13:04:39.413Z",
+      "checkedAt": "2026-12-07T13:20:17.798Z",
       "release": {
         "state": "published",
-        "tagName": "v0.35.35",
-        "url": "https://github.com/GizClaw/gizclaw/releases/tag/v0.35.35",
+        "tagName": "v0.35.36",
+        "url": "https://github.com/GizClaw/gizclaw/releases/tag/v0.35.36",
         "prerelease": false,
-        "publishedAt": "2026-12-07T10:58:01.000Z",
+        "publishedAt": "2026-12-07T13:19:58.000Z",
         "assets": [
           {
             "name": "container-image.json",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/container-image.json",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/container-image.json",
             "state": "uploaded",
             "size": 990
           },
           {
-            "name": "flutter-gizclaw-0.35.35.tar.gz",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/flutter-gizclaw-0.35.35.tar.gz",
+            "name": "flutter-gizclaw-0.35.36.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/flutter-gizclaw-0.35.36.tar.gz",
             "state": "uploaded",
-            "size": 235243
+            "size": 235245
           },
           {
-            "name": "flutter-gizclaw_control-0.35.35.tar.gz",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/flutter-gizclaw_control-0.35.35.tar.gz",
+            "name": "flutter-gizclaw_control-0.35.36.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/flutter-gizclaw_control-0.35.36.tar.gz",
             "state": "uploaded",
             "size": 26103
           },
           {
-            "name": "gizclaw-c-sdk-0.35.35.tar.gz",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/gizclaw-c-sdk-0.35.35.tar.gz",
+            "name": "gizclaw-c-sdk-0.35.36.tar.gz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/gizclaw-c-sdk-0.35.36.tar.gz",
             "state": "uploaded",
-            "size": 251402
+            "size": 251426
           },
           {
-            "name": "gizclaw-c-sdk-0.35.35.tar.gz.sha256",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/gizclaw-c-sdk-0.35.35.tar.gz.sha256",
+            "name": "gizclaw-c-sdk-0.35.36.tar.gz.sha256",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/gizclaw-c-sdk-0.35.36.tar.gz.sha256",
             "state": "uploaded",
             "size": 95
           },
           {
-            "name": "gizclaw_0.35.35_amd64.deb",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/gizclaw_0.35.35_amd64.deb",
+            "name": "gizclaw_0.35.36_amd64.deb",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/gizclaw_0.35.36_amd64.deb",
             "state": "uploaded",
-            "size": 71065112
+            "size": 71066496
           },
           {
-            "name": "gizclaw_0.35.35_arm64.deb",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/gizclaw_0.35.35_arm64.deb",
+            "name": "gizclaw_0.35.36_arm64.deb",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/gizclaw_0.35.36_arm64.deb",
             "state": "uploaded",
-            "size": 62747048
+            "size": 62745916
           },
           {
-            "name": "npm-gizclaw-0.35.35.tgz",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/npm-gizclaw-0.35.35.tgz",
+            "name": "npm-gizclaw-0.35.36.tgz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/npm-gizclaw-0.35.36.tgz",
             "state": "uploaded",
-            "size": 178806
+            "size": 178820
           },
           {
-            "name": "npm-gizclaw-control-0.35.35.tgz",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/npm-gizclaw-control-0.35.35.tgz",
+            "name": "npm-gizclaw-control-0.35.36.tgz",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/npm-gizclaw-control-0.35.36.tgz",
             "state": "uploaded",
-            "size": 26811
+            "size": 26820
           },
           {
             "name": "release-manifest.json",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/release-manifest.json",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/release-manifest.json",
             "state": "uploaded",
             "size": 4906
           },
           {
             "name": "SHA256SUMS",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/SHA256SUMS",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/SHA256SUMS",
             "state": "uploaded",
             "size": 1416
           },
           {
-            "name": "terraform-provider-gizclaw_0.35.35_darwin_amd64.zip",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/terraform-provider-gizclaw_0.35.35_darwin_amd64.zip",
+            "name": "terraform-provider-gizclaw_0.35.36_darwin_amd64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/terraform-provider-gizclaw_0.35.36_darwin_amd64.zip",
             "state": "uploaded",
-            "size": 14310608
+            "size": 14310621
           },
           {
-            "name": "terraform-provider-gizclaw_0.35.35_darwin_arm64.zip",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/terraform-provider-gizclaw_0.35.35_darwin_arm64.zip",
+            "name": "terraform-provider-gizclaw_0.35.36_darwin_arm64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/terraform-provider-gizclaw_0.35.36_darwin_arm64.zip",
             "state": "uploaded",
-            "size": 13282415
+            "size": 13282428
           },
           {
-            "name": "terraform-provider-gizclaw_0.35.35_linux_amd64.zip",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/terraform-provider-gizclaw_0.35.35_linux_amd64.zip",
+            "name": "terraform-provider-gizclaw_0.35.36_linux_amd64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/terraform-provider-gizclaw_0.35.36_linux_amd64.zip",
             "state": "uploaded",
-            "size": 13966177
+            "size": 13966157
           },
           {
-            "name": "terraform-provider-gizclaw_0.35.35_linux_arm64.zip",
-            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.35/terraform-provider-gizclaw_0.35.35_linux_arm64.zip",
+            "name": "terraform-provider-gizclaw_0.35.36_linux_arm64.zip",
+            "browser_download_url": "https://github.com/GizClaw/gizclaw/releases/download/v0.35.36/terraform-provider-gizclaw_0.35.36_linux_arm64.zip",
             "state": "uploaded",
-            "size": 12618474
+            "size": 12618466
           }
         ],
-        "zipball_url": "https://api.github.com/repos/GizClaw/gizclaw/zipball/v0.35.35"
+        "zipball_url": "https://api.github.com/repos/GizClaw/gizclaw/zipball/v0.35.36"
       },
       "releasing": {
         "state": "active",
@@ -335,7 +335,7 @@
     },
     "GizClaw/gizmoth": {
       "repository": "GizClaw/gizmoth",
-      "checkedAt": "2026-12-07T13:04:43.312Z",
+      "checkedAt": "2026-12-07T13:20:19.266Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.13",
@@ -408,7 +408,7 @@
     },
     "GizClaw/gizos": {
       "repository": "GizClaw/gizos",
-      "checkedAt": "2026-12-07T13:04:41.728Z",
+      "checkedAt": "2026-12-07T13:20:19.212Z",
       "release": {
         "state": "published",
         "tagName": "v20261031-200733",
@@ -487,7 +487,7 @@
     },
     "idy/yesman": {
       "repository": "idy/yesman",
-      "checkedAt": "2026-12-07T13:04:41.965Z",
+      "checkedAt": "2026-12-07T13:20:19.181Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.65",
@@ -752,7 +752,7 @@
     },
     "idy/nootify": {
       "repository": "idy/nootify",
-      "checkedAt": "2026-12-07T13:04:45.489Z",
+      "checkedAt": "2026-12-07T13:20:20.643Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.6",
@@ -807,7 +807,7 @@
     },
     "idy/ch348-macos": {
       "repository": "idy/ch348-macos",
-      "checkedAt": "2026-12-07T13:04:44.881Z",
+      "checkedAt": "2026-12-07T13:20:20.184Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.1-dev.13-pkg.1",
@@ -838,7 +838,7 @@
     },
     "idy/tailsplit": {
       "repository": "idy/tailsplit",
-      "checkedAt": "2026-12-07T13:04:45.580Z",
+      "checkedAt": "2026-12-07T13:20:20.711Z",
       "release": {
         "state": "published",
         "tagName": "v0.9.13",
@@ -965,7 +965,7 @@
     },
     "idy/tailrelay": {
       "repository": "idy/tailrelay",
-      "checkedAt": "2026-12-07T13:04:47.647Z",
+      "checkedAt": "2026-12-07T13:20:22.118Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.2",
@@ -1032,7 +1032,7 @@
     },
     "idy/wgc": {
       "repository": "idy/wgc",
-      "checkedAt": "2026-12-07T13:04:46.498Z",
+      "checkedAt": "2026-12-07T13:20:21.301Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1050,7 +1050,7 @@
     },
     "idy/sing-box-flutter": {
       "repository": "idy/sing-box-flutter",
-      "checkedAt": "2026-12-07T13:04:46.552Z",
+      "checkedAt": "2026-12-07T13:20:21.387Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1087,7 +1087,7 @@
     },
     "idy/magpie-design-system": {
       "repository": "idy/magpie-design-system",
-      "checkedAt": "2026-12-07T13:04:48.596Z",
+      "checkedAt": "2026-12-07T13:20:22.691Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.3",
@@ -1105,7 +1105,7 @@
     },
     "idy/homebrew": {
       "repository": "idy/homebrew",
-      "checkedAt": "2026-12-07T13:04:49.012Z",
+      "checkedAt": "2026-12-07T13:20:23.012Z",
       "release": {
         "state": "none",
         "tagName": null,
