@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T11:47:38.412Z",
+  "generatedAt": "2026-12-08T12:06:11.906Z",
   "projects": {
     "gizlet/gizlet": {
       "repository": "gizlet/gizlet",
-      "checkedAt": "2026-12-08T11:47:25.508Z",
+      "checkedAt": "2026-12-08T12:06:03.111Z",
       "release": {
         "state": "none",
         "tagName": null,
@@ -22,7 +22,7 @@
     },
     "gizlet/os": {
       "repository": "gizlet/os",
-      "checkedAt": "2026-12-08T11:47:26.290Z",
+      "checkedAt": "2026-12-08T12:06:03.751Z",
       "release": {
         "state": "published",
         "tagName": "v0.5.5",
@@ -53,7 +53,7 @@
     },
     "gizlet/rayui": {
       "repository": "gizlet/rayui",
-      "checkedAt": "2026-12-08T11:47:24.960Z",
+      "checkedAt": "2026-12-08T12:06:02.810Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.1",
@@ -71,7 +71,7 @@
     },
     "gizlet/browser": {
       "repository": "gizlet/browser",
-      "checkedAt": "2026-12-08T11:47:27.295Z",
+      "checkedAt": "2026-12-08T12:06:04.453Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.4",
@@ -96,7 +96,7 @@
     },
     "gizlet/skill": {
       "repository": "gizlet/skill",
-      "checkedAt": "2026-12-08T11:47:27.796Z",
+      "checkedAt": "2026-12-08T12:06:04.907Z",
       "release": {
         "state": "published",
         "tagName": "hosted-input-v0.2.0",
@@ -127,40 +127,40 @@
     },
     "idy/math-puzzle": {
       "repository": "idy/math-puzzle",
-      "checkedAt": "2026-12-08T11:47:27.219Z",
+      "checkedAt": "2026-12-08T12:06:04.378Z",
       "release": {
         "state": "published",
-        "tagName": "v0.3.7",
-        "url": "https://github.com/idy/math-puzzle/releases/tag/v0.3.7",
+        "tagName": "v0.3.8",
+        "url": "https://github.com/idy/math-puzzle/releases/tag/v0.3.8",
         "prerelease": false,
-        "publishedAt": "2026-12-05T16:39:14.000Z",
+        "publishedAt": "2026-12-08T12:03:20.000Z",
         "assets": [
           {
-            "name": "io.github.idy.math-puzzle-0.3.7-aarch64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.7/io.github.idy.math-puzzle-0.3.7-aarch64-apple-darwin-full.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.8-aarch64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.8/io.github.idy.math-puzzle-0.3.8-aarch64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 6194800
+            "size": 6959465
           },
           {
-            "name": "io.github.idy.math-puzzle-0.3.7-aarch64-unknown-linux-gnu-lite.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.7/io.github.idy.math-puzzle-0.3.7-aarch64-unknown-linux-gnu-lite.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.8-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.8/io.github.idy.math-puzzle-0.3.8-aarch64-unknown-linux-gnu-lite.gzl",
             "state": "uploaded",
-            "size": 5858270
+            "size": 6611209
           },
           {
-            "name": "io.github.idy.math-puzzle-0.3.7-x86_64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.7/io.github.idy.math-puzzle-0.3.7-x86_64-apple-darwin-full.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.8-x86_64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.8/io.github.idy.math-puzzle-0.3.8-x86_64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 6176891
+            "size": 6938469
           },
           {
-            "name": "io.github.idy.math-puzzle-0.3.7-x86_64-pc-windows-msvc-full.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.7/io.github.idy.math-puzzle-0.3.7-x86_64-pc-windows-msvc-full.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.8-x86_64-pc-windows-msvc-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.8/io.github.idy.math-puzzle-0.3.8-x86_64-pc-windows-msvc-full.gzl",
             "state": "uploaded",
-            "size": 6515554
+            "size": 7404152
           }
         ],
-        "zipball_url": "https://api.github.com/repos/idy/math-puzzle/zipball/v0.3.7"
+        "zipball_url": "https://api.github.com/repos/idy/math-puzzle/zipball/v0.3.8"
       },
       "releasing": {
         "state": "unconfigured",
@@ -170,7 +170,7 @@
     },
     "idy/my-pocket-library": {
       "repository": "idy/my-pocket-library",
-      "checkedAt": "2026-12-08T11:47:28.794Z",
+      "checkedAt": "2026-12-08T12:06:05.534Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.3",
@@ -195,7 +195,7 @@
     },
     "idy/my-pocket-vocabulary": {
       "repository": "idy/my-pocket-vocabulary",
-      "checkedAt": "2026-12-08T11:47:28.724Z",
+      "checkedAt": "2026-12-08T12:06:05.567Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.0",
@@ -220,7 +220,7 @@
     },
     "GizClaw/gizclaw": {
       "repository": "GizClaw/gizclaw",
-      "checkedAt": "2026-12-08T11:47:30.167Z",
+      "checkedAt": "2026-12-08T12:06:06.583Z",
       "release": {
         "state": "published",
         "tagName": "v0.35.36",
@@ -329,7 +329,7 @@
     },
     "GizClaw/gizmoth": {
       "repository": "GizClaw/gizmoth",
-      "checkedAt": "2026-12-08T11:47:32.532Z",
+      "checkedAt": "2026-12-08T12:06:07.968Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.13",
@@ -402,7 +402,7 @@
     },
     "GizClaw/gizos": {
       "repository": "GizClaw/gizos",
-      "checkedAt": "2026-12-08T11:47:32.488Z",
+      "checkedAt": "2026-12-08T12:06:08.145Z",
       "release": {
         "state": "published",
         "tagName": "v20261031-200733",
@@ -481,7 +481,7 @@
     },
     "idy/yesman": {
       "repository": "idy/yesman",
-      "checkedAt": "2026-12-08T11:47:32.528Z",
+      "checkedAt": "2026-12-08T12:06:08.059Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.65",
@@ -746,7 +746,7 @@
     },
     "idy/nootify": {
       "repository": "idy/nootify",
-      "checkedAt": "2026-12-08T11:47:34.794Z",
+      "checkedAt": "2026-12-08T12:06:09.637Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.6",
@@ -801,7 +801,7 @@
     },
     "idy/ch348-macos": {
       "repository": "idy/ch348-macos",
-      "checkedAt": "2026-12-08T11:47:33.963Z",
+      "checkedAt": "2026-12-08T12:06:09.142Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.1-dev.13-pkg.1",
@@ -832,7 +832,7 @@
     },
     "idy/tailsplit": {
       "repository": "idy/tailsplit",
-      "checkedAt": "2026-12-08T11:47:34.785Z",
+      "checkedAt": "2026-12-08T12:06:09.612Z",
       "release": {
         "state": "published",
         "tagName": "v0.9.13",
@@ -959,7 +959,7 @@
     },
     "idy/tailrelay": {
       "repository": "idy/tailrelay",
-      "checkedAt": "2026-12-08T11:47:37.107Z",
+      "checkedAt": "2026-12-08T12:06:11.010Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.2",
@@ -1026,7 +1026,7 @@
     },
     "idy/wgc": {
       "repository": "idy/wgc",
-      "checkedAt": "2026-12-08T11:47:35.647Z",
+      "checkedAt": "2026-12-08T12:06:10.300Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1044,7 +1044,7 @@
     },
     "idy/sing-box-flutter": {
       "repository": "idy/sing-box-flutter",
-      "checkedAt": "2026-12-08T11:47:35.818Z",
+      "checkedAt": "2026-12-08T12:06:10.301Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1081,7 +1081,7 @@
     },
     "idy/magpie-design-system": {
       "repository": "idy/magpie-design-system",
-      "checkedAt": "2026-12-08T11:47:38.050Z",
+      "checkedAt": "2026-12-08T12:06:11.587Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.3",
@@ -1099,7 +1099,7 @@
     },
     "idy/homebrew": {
       "repository": "idy/homebrew",
-      "checkedAt": "2026-12-08T11:47:38.412Z",
+      "checkedAt": "2026-12-08T12:06:11.906Z",
       "release": {
         "state": "none",
         "tagName": null,
