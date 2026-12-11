@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T02:06:58.297Z",
+  "generatedAt": "2026-12-11T02:28:15.502Z",
   "projects": {
     "gizlet/gizlet": {
       "repository": "gizlet/gizlet",
-      "checkedAt": "2026-12-11T02:06:47.312Z",
+      "checkedAt": "2026-12-11T02:28:06.063Z",
       "release": {
         "state": "none",
         "tagName": null,
@@ -22,7 +22,7 @@
     },
     "gizlet/os": {
       "repository": "gizlet/os",
-      "checkedAt": "2026-12-11T02:06:48.164Z",
+      "checkedAt": "2026-12-11T02:28:06.625Z",
       "release": {
         "state": "published",
         "tagName": "v0.7.1",
@@ -53,7 +53,7 @@
     },
     "gizlet/rayui": {
       "repository": "gizlet/rayui",
-      "checkedAt": "2026-12-11T02:06:46.954Z",
+      "checkedAt": "2026-12-11T02:28:05.717Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.1",
@@ -71,7 +71,7 @@
     },
     "gizlet/browser": {
       "repository": "gizlet/browser",
-      "checkedAt": "2026-12-11T02:06:49.028Z",
+      "checkedAt": "2026-12-11T02:28:07.338Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.4",
@@ -96,7 +96,7 @@
     },
     "gizlet/skill": {
       "repository": "gizlet/skill",
-      "checkedAt": "2026-12-11T02:06:49.361Z",
+      "checkedAt": "2026-12-11T02:28:07.795Z",
       "release": {
         "state": "published",
         "tagName": "hosted-input-v0.2.0",
@@ -127,40 +127,40 @@
     },
     "idy/math-puzzle": {
       "repository": "idy/math-puzzle",
-      "checkedAt": "2026-12-11T02:06:48.984Z",
+      "checkedAt": "2026-12-11T02:28:07.492Z",
       "release": {
         "state": "published",
-        "tagName": "v0.3.9",
-        "url": "https://github.com/idy/math-puzzle/releases/tag/v0.3.9",
+        "tagName": "v0.3.10",
+        "url": "https://github.com/idy/math-puzzle/releases/tag/v0.3.10",
         "prerelease": false,
-        "publishedAt": "2026-12-10T13:50:44.000Z",
+        "publishedAt": "2026-12-11T02:13:56.000Z",
         "assets": [
           {
-            "name": "io.github.idy.math-puzzle-0.3.9-aarch64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.9/io.github.idy.math-puzzle-0.3.9-aarch64-apple-darwin-full.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.10-aarch64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.10/io.github.idy.math-puzzle-0.3.10-aarch64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 7365717
+            "size": 7393826
           },
           {
-            "name": "io.github.idy.math-puzzle-0.3.9-aarch64-unknown-linux-gnu-lite.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.9/io.github.idy.math-puzzle-0.3.9-aarch64-unknown-linux-gnu-lite.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.10-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.10/io.github.idy.math-puzzle-0.3.10-aarch64-unknown-linux-gnu-lite.gzl",
             "state": "uploaded",
-            "size": 7016653
+            "size": 4502402
           },
           {
-            "name": "io.github.idy.math-puzzle-0.3.9-x86_64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.9/io.github.idy.math-puzzle-0.3.9-x86_64-apple-darwin-full.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.10-x86_64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.10/io.github.idy.math-puzzle-0.3.10-x86_64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 7351827
+            "size": 7384207
           },
           {
-            "name": "io.github.idy.math-puzzle-0.3.9-x86_64-pc-windows-msvc-full.gzl",
-            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.9/io.github.idy.math-puzzle-0.3.9-x86_64-pc-windows-msvc-full.gzl",
+            "name": "io.github.idy.math-puzzle-0.3.10-x86_64-pc-windows-msvc-full.gzl",
+            "browser_download_url": "https://github.com/idy/math-puzzle/releases/download/v0.3.10/io.github.idy.math-puzzle-0.3.10-x86_64-pc-windows-msvc-full.gzl",
             "state": "uploaded",
-            "size": 7815579
+            "size": 7849342
           }
         ],
-        "zipball_url": "https://api.github.com/repos/idy/math-puzzle/zipball/v0.3.9"
+        "zipball_url": "https://api.github.com/repos/idy/math-puzzle/zipball/v0.3.10"
       },
       "releasing": {
         "state": "unconfigured",
@@ -170,40 +170,40 @@
     },
     "idy/my-pocket-library": {
       "repository": "idy/my-pocket-library",
-      "checkedAt": "2026-12-11T02:06:50.260Z",
+      "checkedAt": "2026-12-11T02:28:08.487Z",
       "release": {
         "state": "published",
-        "tagName": "v0.4.1",
-        "url": "https://github.com/idy/my-pocket-library/releases/tag/v0.4.1",
+        "tagName": "v0.4.2",
+        "url": "https://github.com/idy/my-pocket-library/releases/tag/v0.4.2",
         "prerelease": false,
-        "publishedAt": "2026-12-10T06:15:07.000Z",
+        "publishedAt": "2026-12-11T02:15:43.000Z",
         "assets": [
           {
-            "name": "io.gizlet.shelf-0.4.1-aarch64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.1/io.gizlet.shelf-0.4.1-aarch64-apple-darwin-full.gzl",
+            "name": "io.gizlet.shelf-0.4.2-aarch64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.2/io.gizlet.shelf-0.4.2-aarch64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 8464201
+            "size": 8489745
           },
           {
-            "name": "io.gizlet.shelf-0.4.1-aarch64-unknown-linux-gnu-lite.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.1/io.gizlet.shelf-0.4.1-aarch64-unknown-linux-gnu-lite.gzl",
+            "name": "io.gizlet.shelf-0.4.2-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.2/io.gizlet.shelf-0.4.2-aarch64-unknown-linux-gnu-lite.gzl",
             "state": "uploaded",
-            "size": 8540909
+            "size": 6024906
           },
           {
-            "name": "io.gizlet.shelf-0.4.1-x86_64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.1/io.gizlet.shelf-0.4.1-x86_64-apple-darwin-full.gzl",
+            "name": "io.gizlet.shelf-0.4.2-x86_64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.2/io.gizlet.shelf-0.4.2-x86_64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 8813055
+            "size": 8841368
           },
           {
-            "name": "io.gizlet.shelf-0.4.1-x86_64-pc-windows-msvc-full.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.1/io.gizlet.shelf-0.4.1-x86_64-pc-windows-msvc-full.gzl",
+            "name": "io.gizlet.shelf-0.4.2-x86_64-pc-windows-msvc-full.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-library/releases/download/v0.4.2/io.gizlet.shelf-0.4.2-x86_64-pc-windows-msvc-full.gzl",
             "state": "uploaded",
-            "size": 9267353
+            "size": 9300162
           }
         ],
-        "zipball_url": "https://api.github.com/repos/idy/my-pocket-library/zipball/v0.4.1"
+        "zipball_url": "https://api.github.com/repos/idy/my-pocket-library/zipball/v0.4.2"
       },
       "releasing": {
         "state": "unconfigured",
@@ -213,40 +213,40 @@
     },
     "idy/my-pocket-vocabulary": {
       "repository": "idy/my-pocket-vocabulary",
-      "checkedAt": "2026-12-11T02:06:50.195Z",
+      "checkedAt": "2026-12-11T02:28:08.502Z",
       "release": {
         "state": "published",
-        "tagName": "v0.4.1",
-        "url": "https://github.com/idy/my-pocket-vocabulary/releases/tag/v0.4.1",
+        "tagName": "v0.4.2",
+        "url": "https://github.com/idy/my-pocket-vocabulary/releases/tag/v0.4.2",
         "prerelease": false,
-        "publishedAt": "2026-12-10T06:15:23.000Z",
+        "publishedAt": "2026-12-11T02:15:40.000Z",
         "assets": [
           {
-            "name": "io.gizlet.lingo-0.4.1-aarch64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.1/io.gizlet.lingo-0.4.1-aarch64-apple-darwin-full.gzl",
+            "name": "io.gizlet.lingo-0.4.2-aarch64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.2/io.gizlet.lingo-0.4.2-aarch64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 5224099
+            "size": 5250764
           },
           {
-            "name": "io.gizlet.lingo-0.4.1-aarch64-unknown-linux-gnu-lite.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.1/io.gizlet.lingo-0.4.1-aarch64-unknown-linux-gnu-lite.gzl",
+            "name": "io.gizlet.lingo-0.4.2-aarch64-unknown-linux-gnu-lite.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.2/io.gizlet.lingo-0.4.2-aarch64-unknown-linux-gnu-lite.gzl",
             "state": "uploaded",
-            "size": 4996958
+            "size": 2487132
           },
           {
-            "name": "io.gizlet.lingo-0.4.1-x86_64-apple-darwin-full.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.1/io.gizlet.lingo-0.4.1-x86_64-apple-darwin-full.gzl",
+            "name": "io.gizlet.lingo-0.4.2-x86_64-apple-darwin-full.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.2/io.gizlet.lingo-0.4.2-x86_64-apple-darwin-full.gzl",
             "state": "uploaded",
-            "size": 5347709
+            "size": 5374053
           },
           {
-            "name": "io.gizlet.lingo-0.4.1-x86_64-pc-windows-msvc-full.gzl",
-            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.1/io.gizlet.lingo-0.4.1-x86_64-pc-windows-msvc-full.gzl",
+            "name": "io.gizlet.lingo-0.4.2-x86_64-pc-windows-msvc-full.gzl",
+            "browser_download_url": "https://github.com/idy/my-pocket-vocabulary/releases/download/v0.4.2/io.gizlet.lingo-0.4.2-x86_64-pc-windows-msvc-full.gzl",
             "state": "uploaded",
-            "size": 5741416
+            "size": 5770734
           }
         ],
-        "zipball_url": "https://api.github.com/repos/idy/my-pocket-vocabulary/zipball/v0.4.1"
+        "zipball_url": "https://api.github.com/repos/idy/my-pocket-vocabulary/zipball/v0.4.2"
       },
       "releasing": {
         "state": "unconfigured",
@@ -256,7 +256,7 @@
     },
     "GizClaw/gizclaw": {
       "repository": "GizClaw/gizclaw",
-      "checkedAt": "2026-12-11T02:06:51.206Z",
+      "checkedAt": "2026-12-11T02:28:09.489Z",
       "release": {
         "state": "published",
         "tagName": "v0.35.36",
@@ -365,7 +365,7 @@
     },
     "GizClaw/gizmoth": {
       "repository": "GizClaw/gizmoth",
-      "checkedAt": "2026-12-11T02:06:53.194Z",
+      "checkedAt": "2026-12-11T02:28:11.173Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.13",
@@ -438,7 +438,7 @@
     },
     "GizClaw/gizos": {
       "repository": "GizClaw/gizos",
-      "checkedAt": "2026-12-11T02:06:53.159Z",
+      "checkedAt": "2026-12-11T02:28:11.244Z",
       "release": {
         "state": "published",
         "tagName": "v20261031-200733",
@@ -517,7 +517,7 @@
     },
     "idy/yesman": {
       "repository": "idy/yesman",
-      "checkedAt": "2026-12-11T02:06:53.151Z",
+      "checkedAt": "2026-12-11T02:28:11.092Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.65",
@@ -782,7 +782,7 @@
     },
     "idy/nootify": {
       "repository": "idy/nootify",
-      "checkedAt": "2026-12-11T02:06:55.015Z",
+      "checkedAt": "2026-12-11T02:28:12.959Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.6",
@@ -837,7 +837,7 @@
     },
     "idy/ch348-macos": {
       "repository": "idy/ch348-macos",
-      "checkedAt": "2026-12-11T02:06:54.449Z",
+      "checkedAt": "2026-12-11T02:28:12.294Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.1-dev.13-pkg.1",
@@ -868,7 +868,7 @@
     },
     "idy/tailsplit": {
       "repository": "idy/tailsplit",
-      "checkedAt": "2026-12-11T02:06:55.148Z",
+      "checkedAt": "2026-12-11T02:28:12.929Z",
       "release": {
         "state": "published",
         "tagName": "v0.9.13",
@@ -995,7 +995,7 @@
     },
     "idy/tailrelay": {
       "repository": "idy/tailrelay",
-      "checkedAt": "2026-12-11T02:06:57.184Z",
+      "checkedAt": "2026-12-11T02:28:14.520Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.2",
@@ -1062,7 +1062,7 @@
     },
     "idy/wgc": {
       "repository": "idy/wgc",
-      "checkedAt": "2026-12-11T02:06:55.912Z",
+      "checkedAt": "2026-12-11T02:28:13.673Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1080,7 +1080,7 @@
     },
     "idy/sing-box-flutter": {
       "repository": "idy/sing-box-flutter",
-      "checkedAt": "2026-12-11T02:06:55.981Z",
+      "checkedAt": "2026-12-11T02:28:13.624Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1117,7 +1117,7 @@
     },
     "idy/magpie-design-system": {
       "repository": "idy/magpie-design-system",
-      "checkedAt": "2026-12-11T02:06:57.963Z",
+      "checkedAt": "2026-12-11T02:28:15.205Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.3",
@@ -1135,7 +1135,7 @@
     },
     "idy/homebrew": {
       "repository": "idy/homebrew",
-      "checkedAt": "2026-12-11T02:06:58.296Z",
+      "checkedAt": "2026-12-11T02:28:15.502Z",
       "release": {
         "state": "none",
         "tagName": null,
