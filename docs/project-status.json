@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T21:20:53.350Z",
+  "generatedAt": "2026-12-15T21:33:52.085Z",
   "projects": {
     "gizlet/gizlet": {
       "repository": "gizlet/gizlet",
-      "checkedAt": "2026-12-15T21:20:42.513Z",
+      "checkedAt": "2026-12-15T21:33:41.275Z",
       "release": {
         "state": "none",
         "tagName": null,
@@ -22,7 +22,7 @@
     },
     "gizlet/os": {
       "repository": "gizlet/os",
-      "checkedAt": "2026-12-15T21:20:43.279Z",
+      "checkedAt": "2026-12-15T21:33:42.118Z",
       "release": {
         "state": "published",
         "tagName": "v0.14.0",
@@ -53,7 +53,7 @@
     },
     "gizlet/rayui": {
       "repository": "gizlet/rayui",
-      "checkedAt": "2026-12-15T21:20:42.211Z",
+      "checkedAt": "2026-12-15T21:33:40.961Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.1",
@@ -71,7 +71,7 @@
     },
     "gizlet/browser": {
       "repository": "gizlet/browser",
-      "checkedAt": "2026-12-15T21:20:44.081Z",
+      "checkedAt": "2026-12-15T21:33:42.927Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.5",
@@ -96,7 +96,7 @@
     },
     "gizlet/skill": {
       "repository": "gizlet/skill",
-      "checkedAt": "2026-12-15T21:20:44.479Z",
+      "checkedAt": "2026-12-15T21:33:43.316Z",
       "release": {
         "state": "published",
         "tagName": "hosted-input-v0.2.0",
@@ -127,7 +127,7 @@
     },
     "idy/math-puzzle": {
       "repository": "idy/math-puzzle",
-      "checkedAt": "2026-12-15T21:20:44.095Z",
+      "checkedAt": "2026-12-15T21:33:42.973Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.10",
@@ -170,7 +170,7 @@
     },
     "idy/my-pocket-library": {
       "repository": "idy/my-pocket-library",
-      "checkedAt": "2026-12-15T21:20:45.285Z",
+      "checkedAt": "2026-12-15T21:33:44.197Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.4",
@@ -213,7 +213,7 @@
     },
     "idy/my-pocket-vocabulary": {
       "repository": "idy/my-pocket-vocabulary",
-      "checkedAt": "2026-12-15T21:20:45.346Z",
+      "checkedAt": "2026-12-15T21:33:44.126Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.4",
@@ -256,7 +256,7 @@
     },
     "GizClaw/gizclaw": {
       "repository": "GizClaw/gizclaw",
-      "checkedAt": "2026-12-15T21:20:46.452Z",
+      "checkedAt": "2026-12-15T21:33:45.229Z",
       "release": {
         "state": "published",
         "tagName": "v0.35.37",
@@ -365,7 +365,7 @@
     },
     "GizClaw/gizmoth": {
       "repository": "GizClaw/gizmoth",
-      "checkedAt": "2026-12-15T21:20:48.325Z",
+      "checkedAt": "2026-12-15T21:33:47.117Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.13",
@@ -438,7 +438,7 @@
     },
     "GizClaw/gizos": {
       "repository": "GizClaw/gizos",
-      "checkedAt": "2026-12-15T21:20:48.379Z",
+      "checkedAt": "2026-12-15T21:33:47.161Z",
       "release": {
         "state": "published",
         "tagName": "v20261031-200733",
@@ -517,7 +517,7 @@
     },
     "idy/yesman": {
       "repository": "idy/yesman",
-      "checkedAt": "2026-12-15T21:20:48.431Z",
+      "checkedAt": "2026-12-15T21:33:47.172Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.65",
@@ -782,7 +782,7 @@
     },
     "idy/nootify": {
       "repository": "idy/nootify",
-      "checkedAt": "2026-12-15T21:20:50.379Z",
+      "checkedAt": "2026-12-15T21:33:48.912Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.6",
@@ -837,7 +837,7 @@
     },
     "idy/ch348-macos": {
       "repository": "idy/ch348-macos",
-      "checkedAt": "2026-12-15T21:20:49.702Z",
+      "checkedAt": "2026-12-15T21:33:48.374Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.1-dev.13-pkg.1",
@@ -868,7 +868,7 @@
     },
     "idy/tailsplit": {
       "repository": "idy/tailsplit",
-      "checkedAt": "2026-12-15T21:20:50.303Z",
+      "checkedAt": "2026-12-15T21:33:49.103Z",
       "release": {
         "state": "published",
         "tagName": "v0.9.13",
@@ -995,7 +995,7 @@
     },
     "idy/tailrelay": {
       "repository": "idy/tailrelay",
-      "checkedAt": "2026-12-15T21:20:52.274Z",
+      "checkedAt": "2026-12-15T21:33:50.942Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.2",
@@ -1062,7 +1062,7 @@
     },
     "idy/wgc": {
       "repository": "idy/wgc",
-      "checkedAt": "2026-12-15T21:20:51.247Z",
+      "checkedAt": "2026-12-15T21:33:49.935Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1080,7 +1080,7 @@
     },
     "idy/sing-box-flutter": {
       "repository": "idy/sing-box-flutter",
-      "checkedAt": "2026-12-15T21:20:51.161Z",
+      "checkedAt": "2026-12-15T21:33:49.890Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1117,7 +1117,7 @@
     },
     "idy/magpie-design-system": {
       "repository": "idy/magpie-design-system",
-      "checkedAt": "2026-12-15T21:20:52.984Z",
+      "checkedAt": "2026-12-15T21:33:51.772Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.3",
@@ -1135,7 +1135,7 @@
     },
     "idy/homebrew": {
       "repository": "idy/homebrew",
-      "checkedAt": "2026-12-15T21:20:53.350Z",
+      "checkedAt": "2026-12-15T21:33:52.085Z",
       "release": {
         "state": "none",
         "tagName": null,
