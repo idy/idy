@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T18:04:23.323Z",
+  "generatedAt": "2026-12-24T18:18:55.580Z",
   "projects": {
     "gizlet/gizlet": {
       "repository": "gizlet/gizlet",
-      "checkedAt": "2026-12-24T18:04:13.214Z",
+      "checkedAt": "2026-12-24T18:18:44.755Z",
       "release": {
         "state": "none",
         "tagName": null,
@@ -22,7 +22,7 @@
     },
     "gizlet/os": {
       "repository": "gizlet/os",
-      "checkedAt": "2026-12-24T18:04:13.992Z",
+      "checkedAt": "2026-12-24T18:18:45.586Z",
       "release": {
         "state": "published",
         "tagName": "v0.34.0",
@@ -53,7 +53,7 @@
     },
     "gizlet/rayui": {
       "repository": "gizlet/rayui",
-      "checkedAt": "2026-12-24T18:04:12.952Z",
+      "checkedAt": "2026-12-24T18:18:44.334Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.1",
@@ -71,7 +71,7 @@
     },
     "gizlet/browser": {
       "repository": "gizlet/browser",
-      "checkedAt": "2026-12-24T18:04:14.737Z",
+      "checkedAt": "2026-12-24T18:18:46.367Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.5",
@@ -96,7 +96,7 @@
     },
     "gizlet/skill": {
       "repository": "gizlet/skill",
-      "checkedAt": "2026-12-24T18:04:15.079Z",
+      "checkedAt": "2026-12-24T18:18:46.798Z",
       "release": {
         "state": "published",
         "tagName": "hosted-input-v0.2.0",
@@ -127,7 +127,7 @@
     },
     "idy/math-puzzle": {
       "repository": "idy/math-puzzle",
-      "checkedAt": "2026-12-24T18:04:14.711Z",
+      "checkedAt": "2026-12-24T18:18:46.357Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.10",
@@ -170,7 +170,7 @@
     },
     "idy/my-pocket-library": {
       "repository": "idy/my-pocket-library",
-      "checkedAt": "2026-12-24T18:04:15.752Z",
+      "checkedAt": "2026-12-24T18:18:47.628Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.4",
@@ -213,7 +213,7 @@
     },
     "idy/my-pocket-vocabulary": {
       "repository": "idy/my-pocket-vocabulary",
-      "checkedAt": "2026-12-24T18:04:15.815Z",
+      "checkedAt": "2026-12-24T18:18:47.562Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.4",
@@ -256,7 +256,7 @@
     },
     "GizClaw/gizclaw": {
       "repository": "GizClaw/gizclaw",
-      "checkedAt": "2026-12-24T18:04:16.863Z",
+      "checkedAt": "2026-12-24T18:18:48.690Z",
       "release": {
         "state": "published",
         "tagName": "v0.35.42",
@@ -365,7 +365,7 @@
     },
     "GizClaw/gizmoth": {
       "repository": "GizClaw/gizmoth",
-      "checkedAt": "2026-12-24T18:04:18.633Z",
+      "checkedAt": "2026-12-24T18:18:50.513Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.13",
@@ -438,7 +438,7 @@
     },
     "GizClaw/gizos": {
       "repository": "GizClaw/gizos",
-      "checkedAt": "2026-12-24T18:04:18.684Z",
+      "checkedAt": "2026-12-24T18:18:50.532Z",
       "release": {
         "state": "published",
         "tagName": "v20261031-200733",
@@ -517,7 +517,7 @@
     },
     "idy/yesman": {
       "repository": "idy/yesman",
-      "checkedAt": "2026-12-24T18:04:18.617Z",
+      "checkedAt": "2026-12-24T18:18:50.415Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.65",
@@ -782,7 +782,7 @@
     },
     "idy/nootify": {
       "repository": "idy/nootify",
-      "checkedAt": "2026-12-24T18:04:20.322Z",
+      "checkedAt": "2026-12-24T18:18:52.342Z",
       "release": {
         "state": "published",
         "tagName": "v0.3.6",
@@ -837,7 +837,7 @@
     },
     "idy/ch348-macos": {
       "repository": "idy/ch348-macos",
-      "checkedAt": "2026-12-24T18:04:19.704Z",
+      "checkedAt": "2026-12-24T18:18:51.741Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.1-dev.13-pkg.1",
@@ -868,140 +868,134 @@
     },
     "idy/tailsplit": {
       "repository": "idy/tailsplit",
-      "checkedAt": "2026-12-24T18:04:20.568Z",
+      "checkedAt": "2026-12-24T18:18:52.435Z",
       "release": {
         "state": "published",
-        "tagName": "v0.9.14",
-        "url": "https://github.com/idy/tailsplit/releases/tag/v0.9.14",
+        "tagName": "v0.9.15",
+        "url": "https://github.com/idy/tailsplit/releases/tag/v0.9.15",
         "prerelease": false,
-        "publishedAt": "2026-12-24T16:53:57.000Z",
+        "publishedAt": "2026-12-24T18:10:05.000Z",
         "assets": [
           {
             "name": "release-manifest.json",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/release-manifest.json",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/release-manifest.json",
             "state": "uploaded",
             "size": 2766
           },
           {
             "name": "SHA256SUMS",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/SHA256SUMS",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/SHA256SUMS",
             "state": "uploaded",
             "size": 1730
           },
           {
-            "name": "TailSplit_0.9.14_darwin_amd64.dmg",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_darwin_amd64.dmg",
+            "name": "TailSplit_0.9.15_darwin_amd64.dmg",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_darwin_amd64.dmg",
             "state": "uploaded",
-            "size": 88757064
+            "size": 88928733
           },
           {
-            "name": "TailSplit_0.9.14_darwin_amd64.receipt.json",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_darwin_amd64.receipt.json",
+            "name": "TailSplit_0.9.15_darwin_amd64.receipt.json",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_darwin_amd64.receipt.json",
             "state": "uploaded",
             "size": 1065
           },
           {
-            "name": "tailsplit_0.9.14_darwin_amd64.tar.gz",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_darwin_amd64.tar.gz",
+            "name": "tailsplit_0.9.15_darwin_amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_darwin_amd64.tar.gz",
             "state": "uploaded",
-            "size": 12076572
+            "size": 12077900
           },
           {
-            "name": "TailSplit_0.9.14_darwin_amd64.zip",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_darwin_amd64.zip",
+            "name": "TailSplit_0.9.15_darwin_amd64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_darwin_amd64.zip",
             "state": "uploaded",
-            "size": 83586582
+            "size": 83646488
           },
           {
-            "name": "TailSplit_0.9.14_darwin_arm64.dmg",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_darwin_arm64.dmg",
+            "name": "TailSplit_0.9.15_darwin_arm64.dmg",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_darwin_arm64.dmg",
             "state": "uploaded",
-            "size": 81593443
+            "size": 81539615
           },
           {
-            "name": "TailSplit_0.9.14_darwin_arm64.receipt.json",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_darwin_arm64.receipt.json",
+            "name": "TailSplit_0.9.15_darwin_arm64.receipt.json",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_darwin_arm64.receipt.json",
             "state": "uploaded",
             "size": 1065
           },
           {
-            "name": "tailsplit_0.9.14_darwin_arm64.tar.gz",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_darwin_arm64.tar.gz",
+            "name": "tailsplit_0.9.15_darwin_arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_darwin_arm64.tar.gz",
             "state": "uploaded",
-            "size": 11202973
+            "size": 11205316
           },
           {
-            "name": "TailSplit_0.9.14_darwin_arm64.zip",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_darwin_arm64.zip",
+            "name": "TailSplit_0.9.15_darwin_arm64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_darwin_arm64.zip",
             "state": "uploaded",
-            "size": 76507524
+            "size": 76830820
           },
           {
-            "name": "tailsplit_0.9.14_linux_amd64.deb",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_linux_amd64.deb",
+            "name": "tailsplit_0.9.15_linux_amd64.deb",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_linux_amd64.deb",
             "state": "uploaded",
-            "size": 9579132
+            "size": 9580920
           },
           {
-            "name": "tailsplit_0.9.14_linux_amd64.tar.gz",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_linux_amd64.tar.gz",
+            "name": "tailsplit_0.9.15_linux_amd64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_linux_amd64.tar.gz",
             "state": "uploaded",
-            "size": 12870393
+            "size": 12872149
           },
           {
-            "name": "tailsplit_0.9.14_linux_arm64.deb",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_linux_arm64.deb",
+            "name": "tailsplit_0.9.15_linux_arm64.deb",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_linux_arm64.deb",
             "state": "uploaded",
-            "size": 8193536
+            "size": 8192420
           },
           {
-            "name": "tailsplit_0.9.14_linux_arm64.tar.gz",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_linux_arm64.tar.gz",
+            "name": "tailsplit_0.9.15_linux_arm64.tar.gz",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_linux_arm64.tar.gz",
             "state": "uploaded",
-            "size": 11656818
+            "size": 11657940
           },
           {
-            "name": "tailsplit_0.9.14_windows_amd64.zip",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_windows_amd64.zip",
+            "name": "tailsplit_0.9.15_windows_amd64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_windows_amd64.zip",
             "state": "uploaded",
-            "size": 12736495
+            "size": 12738647
           },
           {
-            "name": "TailSplit_0.9.14_windows_amd64_setup.exe",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_windows_amd64_setup.exe",
+            "name": "TailSplit_0.9.15_windows_amd64_setup.exe",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_windows_amd64_setup.exe",
             "state": "uploaded",
-            "size": 318387031
+            "size": 318393935
           },
           {
-            "name": "tailsplit_0.9.14_windows_arm64.zip",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/tailsplit_0.9.14_windows_arm64.zip",
+            "name": "tailsplit_0.9.15_windows_arm64.zip",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/tailsplit_0.9.15_windows_arm64.zip",
             "state": "uploaded",
-            "size": 11274694
+            "size": 11276060
           },
           {
-            "name": "TailSplit_0.9.14_windows_arm64_setup.exe",
-            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.14/TailSplit_0.9.14_windows_arm64_setup.exe",
+            "name": "TailSplit_0.9.15_windows_arm64_setup.exe",
+            "browser_download_url": "https://github.com/idy/tailsplit/releases/download/v0.9.15/TailSplit_0.9.15_windows_arm64_setup.exe",
             "state": "uploaded",
-            "size": 305189367
+            "size": 305189105
           }
         ],
-        "zipball_url": "https://api.github.com/repos/idy/tailsplit/zipball/v0.9.14"
+        "zipball_url": "https://api.github.com/repos/idy/tailsplit/zipball/v0.9.15"
       },
       "releasing": {
-        "state": "active",
-        "versions": [
-          {
-            "version": "v0.9.15",
-            "url": "https://github.com/idy/tailsplit/actions/runs/51635509723",
-            "state": "running"
-          }
-        ]
+        "state": "none",
+        "versions": []
       },
       "errors": []
     },
     "idy/tailrelay": {
       "repository": "idy/tailrelay",
-      "checkedAt": "2026-12-24T18:04:22.384Z",
+      "checkedAt": "2026-12-24T18:18:54.363Z",
       "release": {
         "state": "published",
         "tagName": "v0.1.2",
@@ -1068,7 +1062,7 @@
     },
     "idy/wgc": {
       "repository": "idy/wgc",
-      "checkedAt": "2026-12-24T18:04:21.222Z",
+      "checkedAt": "2026-12-24T18:18:53.182Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1086,7 +1080,7 @@
     },
     "idy/sing-box-flutter": {
       "repository": "idy/sing-box-flutter",
-      "checkedAt": "2026-12-24T18:04:21.314Z",
+      "checkedAt": "2026-12-24T18:18:53.157Z",
       "release": {
         "state": "published",
         "tagName": "v0.2.0",
@@ -1123,7 +1117,7 @@
     },
     "idy/magpie-design-system": {
       "repository": "idy/magpie-design-system",
-      "checkedAt": "2026-12-24T18:04:23.060Z",
+      "checkedAt": "2026-12-24T18:18:55.109Z",
       "release": {
         "state": "published",
         "tagName": "v0.4.3",
@@ -1141,7 +1135,7 @@
     },
     "idy/homebrew": {
       "repository": "idy/homebrew",
-      "checkedAt": "2026-12-24T18:04:23.323Z",
+      "checkedAt": "2026-12-24T18:18:55.580Z",
       "release": {
         "state": "none",
         "tagName": null,
